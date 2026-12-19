@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-19",
-  "source": "Erstrecherche (manuell). Preise in CHF sind Schätzungen aus Hersteller- und Händlerpreisen.",
+  "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
     {
@@ -139,7 +139,7 @@
           "image": "images/trak-racer-tr80.webp"
         },
         {
-          "id": "nlr-f-gt-lite",
+          "id": "next-level-racing-f-gt-lite",
           "brand": "Next Level Racing",
           "name": "F-GT Lite",
           "price": 279,
@@ -168,7 +168,7 @@
       "description": "Direct-Drive-Basen (Motor für das Force Feedback)",
       "products": [
         {
-          "id": "simucube-3-ultimate",
+          "id": "simucube-simucube-3-ultimate",
           "brand": "Simucube",
           "name": "Simucube 3 Ultimate",
           "price": 3090,
@@ -189,7 +189,7 @@
           "image": "images/simucube-3-ultimate.webp"
         },
         {
-          "id": "simucube-3-pro",
+          "id": "simucube-simucube-3-pro",
           "brand": "Simucube",
           "name": "Simucube 3 Pro",
           "price": 1370,
@@ -210,7 +210,7 @@
           "image": "images/simucube-3-pro.webp"
         },
         {
-          "id": "simucube-3-sport",
+          "id": "simucube-simucube-3-sport",
           "brand": "Simucube",
           "name": "Simucube 3 Sport",
           "price": 1149,
@@ -231,7 +231,7 @@
           "image": "images/simucube-3-sport.webp"
         },
         {
-          "id": "fanatec-clubsport-dd-plus",
+          "id": "fanatec-clubsport-dd",
           "brand": "Fanatec",
           "name": "ClubSport DD+",
           "price": 749,
@@ -313,7 +313,7 @@
           "image": "images/moza-r9-v3.webp"
         },
         {
-          "id": "logitech-rs50-system",
+          "id": "logitech-g-rs50-system",
           "brand": "Logitech G",
           "name": "RS50 System",
           "price": 559,
@@ -335,7 +335,7 @@
           "image": "images/logitech-rs50-system.webp"
         },
         {
-          "id": "fanatec-gt-dd-pro",
+          "id": "fanatec-gran-turismo-dd-pro",
           "brand": "Fanatec",
           "name": "Gran Turismo DD Pro",
           "price": 549,
@@ -353,6 +353,25 @@
           ],
           "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us",
           "image": "images/fanatec-gt-dd-pro.webp"
+        },
+        {
+          "id": "sim-lab-dds-torquesync-26",
+          "brand": "Sim-Lab",
+          "name": "DDS TorqueSync 26",
+          "price": 1449,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 94,
+          "value": 72,
+          "why_performance": "26 Nm aus einer 350-V-Architektur mit sehr schneller Regelung, damit spielt die Basis in der Oberklasse mit.",
+          "why_value": "Mit rund 1450 Franken klar günstiger als vergleichbar starke Basen von Simucube.",
+          "specs": [
+            "26 Nm",
+            "350-V-Antrieb",
+            "Nur PC"
+          ],
+          "url": "https://sim-lab.eu/products/dds-torquesync"
         }
       ]
     },
@@ -382,7 +401,7 @@
           "image": "images/cube-controls-f-pro.webp"
         },
         {
-          "id": "asetek-invicta-formula",
+          "id": "asetek-simsports-invicta-formula",
           "brand": "Asetek SimSports",
           "name": "Invicta Formula",
           "price": 1160,
@@ -421,7 +440,7 @@
           "image": "images/moza-fsr2.webp"
         },
         {
-          "id": "asetek-forte-formula-pro",
+          "id": "asetek-simsports-forte-formula-pro",
           "brand": "Asetek SimSports",
           "name": "Forte Formula Pro",
           "price": 585,
@@ -437,25 +456,6 @@
           ],
           "url": "https://www.asetek.com/simsports/",
           "image": "images/asetek-forte-formula-pro.webp"
-        },
-        {
-          "id": "simagic-fx-pro",
-          "brand": "Simagic",
-          "name": "FX Pro",
-          "price": 499,
-          "platforms": [
-            "pc"
-          ],
-          "performance": 83,
-          "value": 80,
-          "why_performance": "Ähnliches High-End-Gefühl wie das Moza FSR2, nur ohne Touchscreen.",
-          "why_value": "Rund 100 Franken günstiger als das FSR2. Achtung: Auslaufmodell, Simagic verkauft die letzten Exemplare.",
-          "specs": [
-            "Auslaufmodell",
-            "Nur PC"
-          ],
-          "url": "https://simagic.com",
-          "image": "images/simagic-fx-pro.webp"
         },
         {
           "id": "fanatec-clubsport-formula-v3",
@@ -479,7 +479,7 @@
           "image": "images/fanatec-clubsport-formula-v3.webp"
         },
         {
-          "id": "thrustmaster-sf1000",
+          "id": "thrustmaster-ferrari-sf1000-edition",
           "brand": "Thrustmaster",
           "name": "Ferrari SF1000 Edition",
           "price": 379,
@@ -507,7 +507,7 @@
       "description": "GT-, D-förmige und runde Lenkräder",
       "products": [
         {
-          "id": "ascher-artura-sport-sc",
+          "id": "ascher-racing-artura-sport-sc",
           "brand": "Ascher Racing",
           "name": "Artura Sport SC",
           "price": 850,
@@ -664,6 +664,26 @@
           ],
           "url": "https://mozaracing.com/products/esx-steering-wheel",
           "image": "images/moza-esx.webp"
+        },
+        {
+          "id": "moza-vision-gs",
+          "brand": "Moza",
+          "name": "Vision GS",
+          "price": 699,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 87,
+          "value": 74,
+          "why_performance": "310-mm-Lenkrad mit integriertem Display, Alu-Rückplatte und Carbon-Verbund-Front, sehr wertig verarbeitet.",
+          "why_value": "Display-Lenkrad zum mittleren Preis, aber teurer als Moza GS V2P ohne Bildschirm.",
+          "specs": [
+            "310 mm",
+            "Integriertes Display",
+            "Moza-Schnellwechsel",
+            "Nur PC"
+          ],
+          "url": "https://mozaracing.com/collections/shop"
         }
       ]
     },
@@ -693,7 +713,7 @@
           "image": "images/simucube-activepedal-ultimate.webp"
         },
         {
-          "id": "heusinkveld-ultimate-plus",
+          "id": "heusinkveld-sim-pedals-ultimate",
           "brand": "Heusinkveld",
           "name": "Sim Pedals Ultimate+",
           "price": 1040,
@@ -713,7 +733,7 @@
           "image": "images/heusinkveld-ultimate-plus.webp"
         },
         {
-          "id": "heusinkveld-sprint",
+          "id": "heusinkveld-sim-pedals-sprint",
           "brand": "Heusinkveld",
           "name": "Sim Pedals Sprint",
           "price": 459,
@@ -752,25 +772,6 @@
           ],
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-crp2.webp"
-        },
-        {
-          "id": "asetek-forte-pedals",
-          "brand": "Asetek SimSports",
-          "name": "Forte Sim Racing Pedals",
-          "price": 535,
-          "platforms": [
-            "pc"
-          ],
-          "performance": 83,
-          "value": 70,
-          "why_performance": "Hochwertige Load-Cell-Pedale mit Asetek-typischer Verarbeitung.",
-          "why_value": "Gut, aber teurer als Moza CRP2 oder Heusinkveld Sprint.",
-          "specs": [
-            "Load Cell",
-            "Nur PC"
-          ],
-          "url": "https://www.asetek.com/simsports/",
-          "image": "images/asetek-forte-pedals.webp"
         },
         {
           "id": "simagic-p1000",
@@ -815,7 +816,7 @@
           "image": "images/fanatec-clubsport-pedals-v3.webp"
         },
         {
-          "id": "logitech-g-pro-pedals",
+          "id": "logitech-g-pro-racing-pedals",
           "brand": "Logitech G",
           "name": "PRO Racing Pedals",
           "price": 379,
@@ -836,7 +837,7 @@
           "image": "images/logitech-g-pro-pedals.webp"
         },
         {
-          "id": "fanatec-csl-pedals-lc",
+          "id": "fanatec-csl-pedals-mit-load-cell-kit",
           "brand": "Fanatec",
           "name": "CSL Pedals mit Load Cell Kit",
           "price": 189,
@@ -857,7 +858,7 @@
           "image": "images/fanatec-csl-pedals-lc.webp"
         },
         {
-          "id": "logitech-rs-pedals",
+          "id": "logitech-g-rs-pedals",
           "brand": "Logitech G",
           "name": "RS Pedals",
           "price": 149,
@@ -876,6 +877,27 @@
           ],
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-rs-pedals.webp"
+        },
+        {
+          "id": "fanatec-podium-pedals-sport",
+          "brand": "Fanatec",
+          "name": "Podium Pedals Sport",
+          "price": 589,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 88,
+          "value": 72,
+          "why_performance": "Neue Podium-Pedale mit sehr fein einstellbarer Load-Cell-Bremse und Alu-Pedalplatten im GT-Stil.",
+          "why_value": "Hochwertig, aber für zwei Pedale nicht günstig; Kupplung kostet extra.",
+          "specs": [
+            "Load Cell",
+            "2 Pedale (Gas und Bremse)",
+            "Konsole über Fanatec-Basis"
+          ],
+          "url": "https://www.fanatec.com/eu/en/p/pedals/crd-9030005-ww/podium-pedals-sport"
         }
       ]
     },
@@ -968,6 +990,47 @@
           ],
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-clubsport-seat.webp"
+        },
+        {
+          "id": "sparco-circuit-ii-qrt",
+          "brand": "Sparco",
+          "name": "Circuit II QRT",
+          "price": 990,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 90,
+          "value": 60,
+          "why_performance": "Sparco-Topmodell der QRT-Reihe mit sehr steifer Schale und starkem Seitenhalt.",
+          "why_value": "Teuerster Sitz der Liste, lohnt sich vor allem für High-End-Rigs.",
+          "specs": [
+            "Glasfaser-Schale",
+            "Halterungen separat",
+            "Für Sim Racing, nicht für Fahrzeuge"
+          ],
+          "url": "https://www.sparco-official.com"
+        },
+        {
+          "id": "sparco-gp-qrt",
+          "brand": "Sparco",
+          "name": "GP QRT",
+          "price": 560,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 82,
+          "value": 76,
+          "why_performance": "Fester Schalensitz mit gutem Halt, deutlich direkter als Liegesitze.",
+          "why_value": "Bei Sim-Lab oft im Paket mit Halterungen erhältlich, dadurch fairer Gesamtpreis.",
+          "specs": [
+            "Glasfaser-Schale",
+            "Bei Sim-Lab mit Halterungen im Paket"
+          ],
+          "url": "https://sim-lab.eu"
         }
       ]
     },
@@ -997,7 +1060,7 @@
           "image": "images/simagic-q1s.webp"
         },
         {
-          "id": "fanatec-clubsport-shifter-sq-v15",
+          "id": "fanatec-clubsport-shifter-sq-v1-5",
           "brand": "Fanatec",
           "name": "ClubSport Shifter SQ V1.5",
           "price": 279,
@@ -1120,7 +1183,7 @@
           "image": "images/thrustmaster-th8s.webp"
         },
         {
-          "id": "logitech-driving-force-shifter",
+          "id": "logitech-g-driving-force-shifter",
           "brand": "Logitech G",
           "name": "Driving Force Shifter",
           "price": 55,
@@ -1148,7 +1211,7 @@
       "description": "Handbremsen für Rally und Drift",
       "products": [
         {
-          "id": "heusinkveld-handbrake-v2",
+          "id": "heusinkveld-sim-handbrake-v2",
           "brand": "Heusinkveld",
           "name": "Sim Handbrake V2",
           "price": 319,
@@ -1168,7 +1231,7 @@
           "image": "images/heusinkveld-handbrake-v2.webp"
         },
         {
-          "id": "sim-lab-xb1",
+          "id": "sim-lab-xb1-loadcell",
           "brand": "Sim-Lab",
           "name": "XB1 Loadcell",
           "price": 189,
@@ -1209,7 +1272,7 @@
           "image": "images/fanatec-clubsport-handbrake-v2.webp"
         },
         {
-          "id": "thrustmaster-tss-sparco",
+          "id": "thrustmaster-tss-handbrake-sparco-mod",
           "brand": "Thrustmaster",
           "name": "TSS Handbrake Sparco Mod+",
           "price": 229,
@@ -1248,6 +1311,26 @@
           ],
           "url": "https://eu.mozaracing.com/products/hbp-handbrake",
           "image": "images/moza-hbp.webp"
+        },
+        {
+          "id": "logitech-rs-shifter-handbrake",
+          "brand": "Logitech",
+          "name": "RS Shifter & Handbrake",
+          "price": 149,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 62,
+          "value": 78,
+          "why_performance": "Kombigerät, das Handbremse und sequenziellen Shifter vereint, aber ohne Load Cell.",
+          "why_value": "Günstiger Einstieg für Konsolen-Fahrer mit Logitech-Basis.",
+          "specs": [
+            "Handbremse + Shifter",
+            "Für Logitech RS50 und G PRO"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals"
         }
       ]
     },
@@ -1257,7 +1340,7 @@
       "description": "Pakete aus Wheelbase, Lenkrad und Pedalen",
       "products": [
         {
-          "id": "simagic-evo-pro-gt-neo-p1000",
+          "id": "simagic-alpha-evo-pro-gt-neo-p1000",
           "brand": "Simagic",
           "name": "Alpha EVO Pro + GT Neo + P1000",
           "price": 1449,
@@ -1278,7 +1361,7 @@
           "image": "images/simagic-evo-pro-gt-neo-p1000.webp"
         },
         {
-          "id": "logitech-rs50-rs-pedals",
+          "id": "logitech-g-rs50-system-rs-pedals",
           "brand": "Logitech G",
           "name": "RS50 System + RS Pedals",
           "price": 699,
@@ -1300,7 +1383,7 @@
           "image": "images/logitech-rs50-rs-pedals.webp"
         },
         {
-          "id": "moza-r5s-pro",
+          "id": "moza-r5s-pro-racing-simulator",
           "brand": "Moza",
           "name": "R5S Pro Racing Simulator",
           "price": 469,
@@ -1383,7 +1466,7 @@
           "image": "images/thrustmaster-t598.webp"
         },
         {
-          "id": "moza-r3-xbox",
+          "id": "moza-r3-racing-bundle-xbox-pc",
           "brand": "Moza",
           "name": "R3 Racing Bundle (Xbox & PC)",
           "price": 439,
@@ -1404,7 +1487,7 @@
           "image": "images/moza-r3-xbox.webp"
         },
         {
-          "id": "logitech-g923",
+          "id": "logitech-g-g923",
           "brand": "Logitech G",
           "name": "G923",
           "price": 249,
@@ -1424,6 +1507,46 @@
           ],
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-g923.webp"
+        },
+        {
+          "id": "thrustmaster-t-gt-iii",
+          "brand": "Thrustmaster",
+          "name": "T-GT III",
+          "price": 679,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 68,
+          "value": 78,
+          "why_performance": "T598-Basis mit 5 Nm, GT-Lenkrad und erstmals Load-Cell-Bremse im T-GT-Paket.",
+          "why_value": "Offiziell für Gran Turismo 7 lizenziert, komplett mit Load-Cell-Pedalen zu einem fairen Preis.",
+          "specs": [
+            "5 Nm",
+            "Load-Cell-Pedale",
+            "PS5/PS4 und PC",
+            "Seit 3.12.2026"
+          ],
+          "url": "https://www.thrustmaster.com"
+        },
+        {
+          "id": "nacon-revosim-rs-pure-bundle",
+          "brand": "Nacon",
+          "name": "Revosim RS Pure Bundle",
+          "price": 829,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 76,
+          "value": 80,
+          "why_performance": "9-Nm-Direct-Drive mit präzisem Force Feedback und Load-Cell-Bremse, laut Tests auf Niveau deutlich teurerer Sets.",
+          "why_value": "Starkes Komplettpaket für unter 850 Franken, aber vorerst nur für PC.",
+          "specs": [
+            "9 Nm",
+            "Load-Cell-Bremse 100 kg",
+            "Nur PC"
+          ],
+          "url": "https://www.nacongaming.com"
         }
       ]
     }
