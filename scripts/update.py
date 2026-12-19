@@ -422,6 +422,27 @@ def resolve_images(data: dict) -> int:
 
 # --------------------------------------------------------------------------
 
+def add_time(data: dict) -> None:
+    """Ergänzt bei "updated" die Uhrzeit, wenn dort nur ein Datum steht.
+
+    Das passiert nach einer Aktualisierung in einer Claude-Session. Genommen wird die
+    Zeit des letzten Commits, der data.json geändert hat.
+    """
+    if "T" in str(data.get("updated", "")):
+        return
+    import subprocess
+    try:
+        out = subprocess.run(
+            ["git", "log", "-1", "--format=%cI", "--", DATA_FILE.name],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.strip()
+        when = dt.datetime.fromisoformat(out)
+    except (OSError, subprocess.CalledProcessError, ValueError):
+        when = dt.datetime.now(dt.timezone.utc)
+    data["updated"] = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"Uhrzeit beim Stand ergänzt: {data['updated']}")
+
+
 def main() -> None:
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date().isoformat()
@@ -432,6 +453,7 @@ def main() -> None:
         print("Kein ANTHROPIC_API_KEY gesetzt: KI-Recherche übersprungen, nur Bilder werden geprüft.")
 
     resolve_images(data)
+    add_time(data)
 
     tmp = DATA_FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
