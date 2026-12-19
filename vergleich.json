@@ -1,0 +1,4 @@
+{
+  "info": "Produkte nur für den Vergleich in der App, z. B. das eigene Lenkrad. Sie stehen nicht in der Rangliste. Format wie in data.json, gruppiert nach Kategorie-id. Die automatische Aktualisierung ändert diese Datei nicht.",
+  "categories": {}
+}

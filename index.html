@@ -30,6 +30,10 @@
       <button type="button" data-value="value">Preis-Leistung</button>
       <button type="button" data-value="performance">Performance</button>
     </div>
+    <label class="pick">
+      <span>Kategorie</span>
+      <select id="category" aria-label="Kategorie"></select>
+    </label>
   </header>
 
   <main id="list" aria-live="polite">
@@ -37,6 +41,14 @@
   </main>
 
   <footer class="foot" id="foot"></footer>
+
+  <div class="cmp-bar" id="cmpbar" hidden>
+    <span id="cmpcount"></span>
+    <button type="button" class="cmp-clear" id="cmpclear">Leeren</button>
+    <button type="button" class="cmp-open" id="cmpopen">Vergleichen</button>
+  </div>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden></div>
 
   <script src="app.js"></script>
 </body>

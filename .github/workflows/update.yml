@@ -43,13 +43,13 @@ jobs:
 
       - name: Neue Liste speichern
         run: |
-          if [ -z "$(git status --porcelain -- data.json images)" ]; then
-            echo "Keine Änderungen an data.json oder den Bildern."
+          if [ -z "$(git status --porcelain -- data.json vergleich.json images)" ]; then
+            echo "Keine Änderungen an den Listen oder den Bildern."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
+          git add data.json vergleich.json
           if [ -d images ]; then git add -A images; fi
           git commit -m "Liste aktualisiert ($(date -u +%Y-%m-%d))"
           git push
@@ -69,7 +69,7 @@ jobs:
       - name: Webseite zusammenstellen
         run: |
           mkdir _site
-          cp -r index.html style.css app.js data.json manifest.webmanifest icons images _site/
+          cp -r index.html style.css app.js data.json vergleich.json manifest.webmanifest icons images _site/
 
       - uses: actions/configure-pages@v6
 

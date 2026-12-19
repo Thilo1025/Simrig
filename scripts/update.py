@@ -8,7 +8,10 @@
    verkleinert und unter images/ gespeichert. Quelle ist das Feld "image", falls es
    eine Adresse enthält (Bild oder Webseite), sonst die Produktseite "url". Bei einer
    Webseite wird deren Vorschaubild (og:image) genommen. Ein leerer String bedeutet
-   "kein Bild".
+   "kein Bild". Das gilt auch für die Produkte in vergleich.json.
+
+vergleich.json enthält Produkte nur für den Vergleich in der App (z. B. das eigene
+Lenkrad). Sie stehen nicht in der Rangliste; die Recherche ändert diese Datei nicht.
 
 Aufruf: python scripts/update.py
 """
@@ -29,6 +32,7 @@ from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data.json"
+EXTRA_FILE = ROOT / "vergleich.json"
 IMAGE_DIR = ROOT / "images"
 IMAGE_SIZE = 300  # Pixel, längere Seite; die App zeigt die Bilder 84 px gross
 
@@ -54,6 +58,20 @@ CATEGORY_RULES = {
     "bundle": "Komplettsets, die mindestens Wheelbase, Lenkrad und Pedale enthalten.",
 }
 
+# Technische Daten pro Kategorie für den Vergleich in der App (Feld "details").
+# Jede Recherche, auch eine in einer Claude-Session, füllt genau diese Felder.
+DETAIL_FIELDS = {
+    "simrig": ["Bauart", "Für Basen bis", "Sitzposition", "Gewicht", "Masse"],
+    "wheelbase": ["Drehmoment", "Encoder", "Schnellkupplung", "Anschlüsse", "Gewicht"],
+    "wheel-formula": ["Durchmesser", "Gewicht", "Tasten", "Display", "Schaltwippen", "Schnellkupplung"],
+    "wheel-gt": ["Durchmesser", "Gewicht", "Tasten", "Display", "Schaltwippen", "Schnellkupplung"],
+    "pedals": ["Pedale", "Bremse", "Gas und Kupplung", "Anschluss", "Gewicht"],
+    "seat": ["Schale", "Grösse", "Gewicht", "FIA-Homologation", "Befestigung"],
+    "shifter": ["Typ", "Gänge", "Sensor", "Anschluss", "Material"],
+    "handbrake": ["Sensor", "Max. Kraft", "Modus", "Anschluss", "Material"],
+    "bundle": ["Wheelbase", "Drehmoment", "Lenkrad", "Pedale", "Extras"],
+}
+
 SYSTEM_PROMPT = """Du recherchierst für die App "Sim Ranking", die Sim-Racer in der Schweiz zeigt, welche Produkte gerade die besten auf dem Markt sind. Die App zeigt pro Kategorie die Top 3, wahlweise nach Performance oder nach Preis-Leistung, gefiltert nach Plattform (PC, PlayStation, Xbox) und nach Budget.
 
 Arbeitsweise:
@@ -66,6 +84,7 @@ Arbeitsweise:
 - value (0-100): Preis-Leistung innerhalb der Kategorie. Hoch, wenn man für den Preis ungewöhnlich viel bekommt.
 - why_performance und why_value: je 1-2 kurze, konkrete Sätze auf Deutsch (Schweizer Schreibweise, also "ss" statt "ß"), warum das Produkt bei Performance bzw. Preis-Leistung so eingestuft ist.
 - specs: 2-4 kurze Stichworte auf Deutsch mit den wichtigsten Daten (z. B. Drehmoment, Load Cell, Plattform-Bedingungen).
+- details: technische Daten für den Vergleich in der App, als Objekt mit genau den Feldnamen, die für die Kategorie genannt sind (DETAIL_FIELDS), in dieser Reihenfolge. Werte kurz mit Einheit, z. B. "300 mm", "25 Nm", "Load Cell, 120 kg". Ein Feld, das du nicht verlässlich findest, lässt du weg; nichts erfinden.
 - url: offizielle Produktseite des Herstellers. Nur wenn es keine gibt, die Startseite des Herstellers.
 - brand und name getrennt angeben, z. B. brand "Simucube", name "Simucube 3 Pro".
 
@@ -92,6 +111,7 @@ SUBMIT_TOOL = {
                         "why_performance": {"type": "string"},
                         "why_value": {"type": "string"},
                         "specs": {"type": "array", "items": {"type": "string"}},
+                        "details": {"type": "object", "additionalProperties": {"type": "string"}},
                         "url": {"type": "string"},
                     },
                     "required": [
@@ -131,6 +151,21 @@ def clean_text(value, field: str, index: int) -> str:
     if not isinstance(value, str) or not value.strip():
         raise InvalidProducts(f"Produkt {index + 1}: Feld '{field}' fehlt oder ist leer")
     return value.strip().replace("ß", "ss")
+
+
+def clean_details(value, index: int) -> dict:
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise InvalidProducts(f"Produkt {index + 1}: 'details' ist kein Objekt")
+    details = {}
+    for key, text in value.items():
+        if isinstance(text, bool) or not isinstance(text, (str, int, float)) or not isinstance(key, str):
+            continue
+        text = str(text).strip().replace("ß", "ss")
+        if key.strip() and text and text not in ("-", "–", "?", "unbekannt"):
+            details[key.strip()] = text
+    return details
 
 
 def validate_products(raw) -> list[dict]:
@@ -176,6 +211,7 @@ def validate_products(raw) -> list[dict]:
             "why_performance": clean_text(item.get("why_performance"), "why_performance", i),
             "why_value": clean_text(item.get("why_value"), "why_value", i),
             "specs": [s.strip().replace("ß", "ss") for s in specs if s.strip()][:4],
+            "details": clean_details(item.get("details"), i),
             "url": url,
         })
     if len(products) < MIN_PRODUCTS:
@@ -189,13 +225,14 @@ def validate_products(raw) -> list[dict]:
 
 def category_prompt(category: dict, today: str) -> str:
     current = [
-        {k: p.get(k) for k in ("brand", "name", "price", "platforms", "performance", "value", "specs", "url")}
+        {k: p.get(k) for k in ("brand", "name", "price", "platforms", "performance", "value", "specs", "details", "url")}
         for p in category["products"]
     ]
     return (
         f"Heute ist der {today}.\n\n"
         f"Kategorie: {category['name']} ({category['description']})\n"
-        f"Regel für diese Kategorie: {CATEGORY_RULES.get(category['id'], category['description'])}\n\n"
+        f"Regel für diese Kategorie: {CATEGORY_RULES.get(category['id'], category['description'])}\n"
+        f"Felder für details: {', '.join(DETAIL_FIELDS.get(category['id'], []))}\n\n"
         "Bisherige Liste der App (kann veraltet sein; prüfen, aktualisieren, Neuheiten ergänzen, "
         "nicht mehr erhältliche Produkte entfernen):\n"
         f"{json.dumps(current, ensure_ascii=False, indent=1)}"
@@ -286,9 +323,12 @@ def run_research(data: dict, today: str) -> bool:
             continue
 
         old_images = {p["url"]: p["image"] for p in category["products"] if "image" in p}
+        old_details = {p["id"]: p.get("details") for p in category["products"]}
         for product in products:
             if product["url"] in old_images:
                 product["image"] = old_images[product["url"]]
+            if not product["details"] and old_details.get(product["id"]):
+                product["details"] = old_details[product["id"]]
         category["products"] = products
         updated += 1
         print(f"    {len(products)} Produkte übernommen")
@@ -399,8 +439,9 @@ def fetch_product_image(product: dict) -> str:
         return ""
 
 
-def resolve_images(data: dict) -> int:
+def resolve_images(data: dict, extras: dict | None = None) -> int:
     products = [p for c in data["categories"] for p in c["products"]]
+    products += [p for items in (extras or {}).get("categories", {}).values() for p in items]
     todo = [p for p in products if p.get("image") != "" and not local_image_exists(p)]
     if todo:
         print(f"Lade Bilder für {len(todo)} Produkte …")
@@ -452,13 +493,17 @@ def main() -> None:
     else:
         print("Kein ANTHROPIC_API_KEY gesetzt: KI-Recherche übersprungen, nur Bilder werden geprüft.")
 
-    resolve_images(data)
+    extras = json.loads(EXTRA_FILE.read_text(encoding="utf-8")) if EXTRA_FILE.exists() else None
+    resolve_images(data, extras)
     add_time(data)
 
-    tmp = DATA_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    tmp.replace(DATA_FILE)
-    print("data.json gespeichert.")
+    for path, content in ((DATA_FILE, data), (EXTRA_FILE, extras)):
+        if content is None:
+            continue
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(content, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(path)
+        print(f"{path.name} gespeichert.")
 
 
 if __name__ == "__main__":
