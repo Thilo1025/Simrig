@@ -652,7 +652,7 @@
           ],
           "details": {},
           "url": "https://www.ascher-racing.com",
-          "image": "https://www.watercoolinguk.co.uk/product/ascher-racing-f28-sc-v2/"
+          "image": "images/ascher-racing-f28-sc-v2.webp"
         },
         {
           "id": "simagic-fx-pro",
@@ -964,7 +964,7 @@
             "Display": "2.99 Zoll HD"
           },
           "url": "https://mozaracing.com/products/ks-pro-wheel",
-          "image": "https://www.gtplanet.net/rigbuilder/products/ks-pro-steering-wheel/"
+          "image": "images/moza-ks-pro.webp"
         },
         {
           "id": "moza-cs-pro",
@@ -2103,7 +2103,7 @@
             "Pedale": "ClubSport Pedals V3"
           },
           "url": "https://www.fanatec.com/eu/en/p/sim-racing-bundles/r2r_cs_dd+_qr2_gt3_eu/clubsport-dd-plus-ready2race-gt3-bundle-for-xbox-eu",
-          "image": "https://www.gtplanet.net/rigbuilder/products/clubsport-dd-ready2race-gt3-bundle-18-nm/"
+          "image": "images/fanatec-clubsport-dd-ready2race-gt3-bundle-18-nm.webp"
         },
         {
           "id": "fanatec-gran-turismo-dd-pro-5-nm",
@@ -2128,7 +2128,7 @@
             "Pedale": "2 Pedale, Hall-Sensoren"
           },
           "url": "https://fanatec.com/eu-en/bundles/gran-turismo-dd-pro-5-nm",
-          "image": "https://www.gtplanet.net/rigbuilder/products/gran-turismo-dd-pro-5-nm/"
+          "image": "images/fanatec-gran-turismo-dd-pro-5-nm.webp"
         },
         {
           "id": "fanatec-csl-dd-ready2race-bundle-8-nm",
@@ -2202,7 +2202,7 @@
             "Extras": "Tischklemme"
           },
           "url": "https://www.cammusracing.com",
-          "image": "https://simracerzone.com/products/cammus-c5-bundle"
+          "image": "images/cammus-c5-bundle.webp"
         },
         {
           "id": "thrustmaster-t300-rs-gt-edition",
@@ -2253,7 +2253,7 @@
             "Lenkrad": "28 cm, Leder"
           },
           "url": "https://www.thrustmaster.com/products/tx-racing-wheel-leather-edition/",
-          "image": "https://www.ldlc.com/en/product/PB00206061.html"
+          "image": "images/thrustmaster-tx-racing-wheel-leather-edition.webp"
         },
         {
           "id": "thrustmaster-t248r",
@@ -2279,7 +2279,7 @@
             "Pedale": "T3PM, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t248r/",
-          "image": "https://www.gtplanet.net/rigbuilder/products/t248r/"
+          "image": "images/thrustmaster-t248r.webp"
         },
         {
           "id": "thrustmaster-t248-xbox-pc",
@@ -2305,7 +2305,7 @@
             "Pedale": "T3PM, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t248/",
-          "image": "https://www.gtplanet.net/rigbuilder/products/t248-wheel-xbox/"
+          "image": "images/thrustmaster-t248-xbox-pc.webp"
         },
         {
           "id": "logitech-g-g29-g920-driving-force",
@@ -2332,7 +2332,7 @@
             "Pedale": "3 Pedale"
           },
           "url": "https://www.logitechg.com/de-ch/products/driving/driving-force-racing-wheel.html",
-          "image": "https://www.gtplanet.net/rigbuilder/products/g29-fixed-wheel-playstation-pc/"
+          "image": "images/logitech-g-g29-g920-driving-force.webp"
         },
         {
           "id": "thrustmaster-t128",
@@ -2358,7 +2358,7 @@
             "Pedale": "T2PM, 2 Pedale, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t128/",
-          "image": "https://www.gtplanet.net/rigbuilder/products/t128/"
+          "image": "images/thrustmaster-t128.webp"
         }
       ]
     }
