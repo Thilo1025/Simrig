@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sim Ranking</title>
+  <meta name="description" content="Die aktuell besten Sim-Racing-Produkte nach Performance oder Preis-Leistung.">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sim Ranking">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="title-row">
+      <h1>Sim Ranking</h1>
+      <span class="updated" id="updated"></span>
+    </div>
+    <div class="seg" id="platform" role="group" aria-label="Plattform">
+      <button type="button" data-value="pc">PC</button>
+      <button type="button" data-value="ps">PlayStation</button>
+      <button type="button" data-value="xbox">Xbox</button>
+    </div>
+    <div class="seg" id="mode" role="group" aria-label="Bewertung">
+      <button type="button" data-value="value">Preis-Leistung</button>
+      <button type="button" data-value="performance">Performance</button>
+    </div>
+  </header>
+
+  <main id="list" aria-live="polite">
+    <p class="state">Lade Daten …</p>
+  </main>
+
+  <footer class="foot" id="foot"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

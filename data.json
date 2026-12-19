@@ -1,0 +1,1408 @@
+{
+  "updated": "2026-12-19",
+  "source": "Erstrecherche (manuell). Preise in CHF sind Schätzungen aus Hersteller- und Händlerpreisen.",
+  "currency": "CHF",
+  "categories": [
+    {
+      "id": "simrig",
+      "name": "Simrig",
+      "description": "Vollwertige Cockpits (Alu-Profil, Rohrrahmen)",
+      "products": [
+        {
+          "id": "sim-lab-p1x-pro",
+          "brand": "Sim-Lab",
+          "name": "P1X Pro",
+          "price": 713,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 91,
+          "value": 85,
+          "why_performance": "Extrem steifes Alu-Profil-Rig, das auch 25-Nm-Basen und Load-Cell-Pedale ohne Flex trägt. Lässt sich sehr fein für GT- und Formel-Sitzposition einstellen.",
+          "why_value": "Profi-Steifigkeit zu einem Preis, der kaum über Mittelklasse-Rigs liegt. Mit dem Modulsystem wächst es mit jedem Upgrade mit.",
+          "specs": [
+            "Alu-Profil 40×160",
+            "Für DD-Basen bis 35 Nm",
+            "GT- und Formel-Position"
+          ],
+          "url": "https://sim-lab.eu",
+          "image": ""
+        },
+        {
+          "id": "alpine-racing-trx-v2",
+          "brand": "Alpine Racing",
+          "name": "TRX V2",
+          "price": 1290,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 93,
+          "value": 55,
+          "why_performance": "Premium-Rig mit sehr massivem Rahmen und hochwertiger Verarbeitung. Gehört zu den steifsten Cockpits auf dem Markt.",
+          "why_value": "Top-Qualität, aber deutlich teurer als ähnlich steife Alu-Profil-Rigs.",
+          "specs": [
+            "Premium-Rahmen",
+            "Für High-End-DD-Basen",
+            "Sehr hohe Steifigkeit"
+          ],
+          "url": "https://trakracer.com",
+          "image": ""
+        },
+        {
+          "id": "trak-racer-tr160",
+          "brand": "Trak Racer",
+          "name": "TR160",
+          "price": 599,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 88,
+          "value": 78,
+          "why_performance": "Bewährtes 160er-Alu-Profil-Rig, sehr verwindungssteif und für starke DD-Basen ausgelegt.",
+          "why_value": "Solide Steifigkeit zum fairen Preis. Die Anleitung gilt aber als veraltet, was den Aufbau mühsam macht.",
+          "specs": [
+            "Alu-Profil 160 mm",
+            "Für starke DD-Basen",
+            "Viel Zubehör verfügbar"
+          ],
+          "url": "https://trakracer.com",
+          "image": ""
+        },
+        {
+          "id": "fanatec-clubsport-gt-cockpit",
+          "brand": "Fanatec",
+          "name": "ClubSport GT Cockpit",
+          "price": 1079,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 84,
+          "value": 55,
+          "why_performance": "Stabiles Cockpit mit direkter Passform für Fanatec-Basen, Pedale und Zubehör.",
+          "why_value": "Praktisch im Fanatec-Ökosystem, aber teurer als vergleichbar steife Alu-Profil-Rigs.",
+          "specs": [
+            "Fanatec-Montagepunkte",
+            "GT-Sitzposition"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        },
+        {
+          "id": "sim-lab-gt1-evo",
+          "brand": "Sim-Lab",
+          "name": "GT1 Evo",
+          "price": 379,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 82,
+          "value": 92,
+          "why_performance": "Kompaktes Alu-Profil-Rig, das mittelstarke DD-Basen sauber trägt.",
+          "why_value": "Gilt als bester Einstieg in Alu-Profil-Rigs: wenig Geld, kein Flex bei typischen DD-Basen, voll erweiterbar.",
+          "specs": [
+            "Alu-Profil",
+            "Für DD-Basen bis ca. 20 Nm",
+            "Erweiterbar"
+          ],
+          "url": "https://sim-lab.eu",
+          "image": ""
+        },
+        {
+          "id": "trak-racer-tr80",
+          "brand": "Trak Racer",
+          "name": "TR80",
+          "price": 449,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 80,
+          "value": 82,
+          "why_performance": "Kompaktes 80er-Profil-Rig, ausreichend steif für die meisten DD-Basen.",
+          "why_value": "Günstiger Alu-Profil-Einstieg, wird oft als Preis-Leistungs-Tipp genannt.",
+          "specs": [
+            "Alu-Profil 80 mm",
+            "Kompakte Bauform"
+          ],
+          "url": "https://trakracer.com",
+          "image": ""
+        },
+        {
+          "id": "nlr-f-gt-lite",
+          "brand": "Next Level Racing",
+          "name": "F-GT Lite",
+          "price": 279,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 55,
+          "value": 70,
+          "why_performance": "Klappbares Cockpit mit integriertem Sitz, für Riemen- und schwache DD-Lenkräder ausreichend.",
+          "why_value": "Günstig und platzsparend, für starke DD-Basen aber zu weich.",
+          "specs": [
+            "Klappbar",
+            "Mit Sitz",
+            "Für Einsteiger-Lenkräder"
+          ],
+          "url": "https://nextlevelracing.com",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "wheelbase",
+      "name": "Wheelbase",
+      "description": "Direct-Drive-Basen (Motor für das Force Feedback)",
+      "products": [
+        {
+          "id": "simucube-3-ultimate",
+          "brand": "Simucube",
+          "name": "Simucube 3 Ultimate",
+          "price": 3090,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 99,
+          "value": 42,
+          "why_performance": "Das Flaggschiff: 35 Nm mit neuem IPM-Motor, extrem detailliertes und ruhiges Force Feedback. Seit Juni 2026 erhältlich.",
+          "why_value": "Die Spitze des Marktes, aber mehr als doppelt so teuer wie die Simucube 3 Pro.",
+          "specs": [
+            "35 Nm",
+            "IPM-Motor",
+            "5 Jahre Garantie",
+            "Nur PC"
+          ],
+          "url": "https://simucube.com/en-us/simucube-3-ultimate/"
+        },
+        {
+          "id": "simucube-3-pro",
+          "brand": "Simucube",
+          "name": "Simucube 3 Pro",
+          "price": 1370,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 95,
+          "value": 70,
+          "why_performance": "25 Nm und das feine Simucube-Force-Feedback der dritten Generation. Für fast alle Fahrer mehr als genug Kraft.",
+          "why_value": "Fast Ultimate-Niveau für weniger als die Hälfte des Preises.",
+          "specs": [
+            "25 Nm",
+            "SPM-Motor",
+            "3 Jahre Garantie",
+            "Nur PC"
+          ],
+          "url": "https://simucube.com/pages/simucube-3"
+        },
+        {
+          "id": "simucube-3-sport",
+          "brand": "Simucube",
+          "name": "Simucube 3 Sport",
+          "price": 1149,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 91,
+          "value": 72,
+          "why_performance": "Gleiche Plattform und Software wie die Pro, nur mit 15 Nm. Das Force Feedback ist genauso detailliert.",
+          "why_value": "Günstigster Einstieg in die Simucube-3-Qualität.",
+          "specs": [
+            "15 Nm",
+            "SPM-Motor",
+            "3 Jahre Garantie",
+            "Nur PC"
+          ],
+          "url": "https://simucube.com/pages/simucube-3"
+        },
+        {
+          "id": "fanatec-clubsport-dd-plus",
+          "brand": "Fanatec",
+          "name": "ClubSport DD+",
+          "price": 749,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 86,
+          "value": 85,
+          "why_performance": "Stärkste Basis für PlayStation: nach dem Treiber-Update 18 Nm mit FullForce. Riesiges Ökosystem an Lenkrädern und Pedalen.",
+          "why_value": "Viel Kraft und Konsolen-Support zu einem fairen Preis.",
+          "specs": [
+            "18 Nm (nach Update)",
+            "PS5/PS4 und PC",
+            "Xbox nur mit Xbox-Lenkrad"
+          ],
+          "url": "https://www.fanatec.com/eu/en/p/wheel-bases/cs_dd+_eu/clubsport-dd-plus"
+        },
+        {
+          "id": "moza-r16s-ultra",
+          "brand": "Moza",
+          "name": "R16S Ultra",
+          "price": 649,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 85,
+          "value": 90,
+          "why_performance": "18 Nm, seit 10.12.2026 offiziell für PlayStation lizenziert. PUREFORCE-Force-Feedback in Gran Turismo 7 und iRacing.",
+          "why_value": "Das meiste Drehmoment pro Franken mit Konsolen-Support.",
+          "specs": [
+            "18 Nm",
+            "PS5/PS4 und PC",
+            "Xbox mit Moza-ESX-Lenkrad"
+          ],
+          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup"
+        },
+        {
+          "id": "simagic-alpha-evo-pro",
+          "brand": "Simagic",
+          "name": "Alpha EVO Pro",
+          "price": 649,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 84,
+          "value": 88,
+          "why_performance": "18 Nm mit sehr direktem, kräftigem Force Feedback und ausgereifter Software.",
+          "why_value": "Viel Leistung für wenig Geld, wenn du nur am PC fährst.",
+          "specs": [
+            "18 Nm",
+            "Nur PC"
+          ],
+          "url": "https://simagic.com/blogs/news/alpha-evo-series-out-now-html"
+        },
+        {
+          "id": "moza-r9-v3",
+          "brand": "Moza",
+          "name": "R9 V3",
+          "price": 399,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 72,
+          "value": 87,
+          "why_performance": "9 Nm reichen für sauberes Force Feedback in allen gängigen Sims.",
+          "why_value": "Einer der besten Mittelklasse-Einstiege in Direct Drive am PC.",
+          "specs": [
+            "9 Nm",
+            "Nur PC (laut Moza-Support)"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "logitech-rs50-system",
+          "brand": "Logitech G",
+          "name": "RS50 System",
+          "price": 559,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 70,
+          "value": 82,
+          "why_performance": "8 Nm Direct Drive mit TRUEFORCE, inklusive RS Wheel Hub und rundem Lenkrad.",
+          "why_value": "Fertiges Paket aus Basis und Lenkrad für Konsole und PC zu einem fairen Preis.",
+          "specs": [
+            "8 Nm",
+            "Inkl. Lenkrad",
+            "PS- oder Xbox-Version (jeweils mit PC)"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system"
+        },
+        {
+          "id": "fanatec-gt-dd-pro",
+          "brand": "Fanatec",
+          "name": "Gran Turismo DD Pro",
+          "price": 549,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 68,
+          "value": 74,
+          "why_performance": "8 Nm, offiziell für Gran Turismo 7 abgestimmt. Bekommt FullForce-Support.",
+          "why_value": "Solide PlayStation-Basis, die ClubSport DD+ bietet aber mehr Kraft pro Franken.",
+          "specs": [
+            "8 Nm",
+            "PS5/PS4 und PC"
+          ],
+          "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us"
+        }
+      ]
+    },
+    {
+      "id": "wheel-formula",
+      "name": "Lenkrad Formel",
+      "description": "Formel-Lenkräder für Open-Wheeler und Prototypen",
+      "products": [
+        {
+          "id": "cube-controls-f-pro",
+          "brand": "Cube Controls",
+          "name": "F-Pro",
+          "price": 890,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 93,
+          "value": 60,
+          "why_performance": "Echte Rennsport-Qualität aus Italien. Wird in Tests für die sehr hohe Verarbeitungsqualität gelobt, kabellos oder per USB.",
+          "why_value": "Premium-Preis. Für das Geld bekommst du aber ein Lenkrad auf Profi-Niveau.",
+          "specs": [
+            "USB oder Bluetooth",
+            "Carbon",
+            "Nur PC"
+          ],
+          "url": "https://www.cubecontrols.com",
+          "image": ""
+        },
+        {
+          "id": "asetek-invicta-formula",
+          "brand": "Asetek SimSports",
+          "name": "Invicta Formula",
+          "price": 1160,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 92,
+          "value": 50,
+          "why_performance": "High-End-Formel-Lenkrad mit hochwertiger Haptik und vielen Bedienelementen.",
+          "why_value": "Sehr teuer, das Cube Controls F-Pro bietet ähnliche Qualität günstiger.",
+          "specs": [
+            "High-End",
+            "Nur PC"
+          ],
+          "url": "https://www.asetek.com/simsports/",
+          "image": ""
+        },
+        {
+          "id": "moza-fsr2",
+          "brand": "Moza",
+          "name": "FSR2",
+          "price": 649,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 86,
+          "value": 72,
+          "why_performance": "Formel-Lenkrad mit 4,3-Zoll-Touchscreen für Telemetrie, sehr umfangreich ausgestattet.",
+          "why_value": "Viele Funktionen, aber teurer als vergleichbare Lenkräder ohne Display.",
+          "specs": [
+            "4,3\" Touchscreen",
+            "Moza-Schnellwechsel",
+            "Nur PC"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "asetek-forte-formula-pro",
+          "brand": "Asetek SimSports",
+          "name": "Forte Formula Pro",
+          "price": 585,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 84,
+          "value": 74,
+          "why_performance": "Hochwertiges Formel-Lenkrad aus der Asetek-Mittelklasse mit gutem Grip und präzisen Paddles.",
+          "why_value": "Etwa halb so teuer wie das Invicta und trotzdem auf hohem Niveau.",
+          "specs": [
+            "Nur PC"
+          ],
+          "url": "https://www.asetek.com/simsports/",
+          "image": ""
+        },
+        {
+          "id": "simagic-fx-pro",
+          "brand": "Simagic",
+          "name": "FX Pro",
+          "price": 499,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 83,
+          "value": 80,
+          "why_performance": "Ähnliches High-End-Gefühl wie das Moza FSR2, nur ohne Touchscreen.",
+          "why_value": "Rund 100 Franken günstiger als das FSR2. Achtung: Auslaufmodell, Simagic verkauft die letzten Exemplare.",
+          "specs": [
+            "Auslaufmodell",
+            "Nur PC"
+          ],
+          "url": "https://simagic.com",
+          "image": ""
+        },
+        {
+          "id": "fanatec-clubsport-formula-v3",
+          "brand": "Fanatec",
+          "name": "ClubSport Formula V3",
+          "price": 329,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 80,
+          "value": 92,
+          "why_performance": "Neu seit April 2026: 290 mm Metall-Lenkrad mit Alcantara, 2,7-Zoll-OLED und zwei Vibrationsmotoren.",
+          "why_value": "Ein vollwertiges Formel-Lenkrad zum Mittelklasse-Preis. Auf PS braucht es eine PS-fähige Fanatec-Basis.",
+          "specs": [
+            "290 mm",
+            "2,7\" OLED",
+            "PS mit ClubSport DD+ / GT DD Pro"
+          ],
+          "url": "https://www.fanatec.com/eu/en/p/steering-wheels/CRD-9020019-WW/clubsport-formula-v3"
+        },
+        {
+          "id": "thrustmaster-sf1000",
+          "brand": "Thrustmaster",
+          "name": "Ferrari SF1000 Edition",
+          "price": 379,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 70,
+          "value": 72,
+          "why_performance": "Das Telemetrie-Lenkrad: 4,3-Zoll-Display mit bis zu 69 Infos je nach Spiel.",
+          "why_value": "Läuft auf allen Plattformen mit Thrustmaster-Basen, kostet für die Klasse aber etwas viel.",
+          "specs": [
+            "4,3\" Display",
+            "Für Thrustmaster-Basen"
+          ],
+          "url": "https://www.thrustmaster.com",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "wheel-gt",
+      "name": "Lenkrad GT/rund",
+      "description": "GT-, D-förmige und runde Lenkräder",
+      "products": [
+        {
+          "id": "ascher-artura-sport-sc",
+          "brand": "Ascher Racing",
+          "name": "Artura Sport SC",
+          "price": 850,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 92,
+          "value": 60,
+          "why_performance": "Handgefertigtes GT-Lenkrad mit erstklassigen Schaltern und Paddles, beliebt bei Profis.",
+          "why_value": "Teuer, dafür auf Langlebigkeit und Profi-Einsatz gebaut.",
+          "specs": [
+            "Simucube Wireless (SC)",
+            "Nur PC"
+          ],
+          "url": "https://www.ascher-racing.com",
+          "image": ""
+        },
+        {
+          "id": "cube-controls-gt-pro-v2",
+          "brand": "Cube Controls",
+          "name": "GT Pro V2",
+          "price": 820,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 91,
+          "value": 62,
+          "why_performance": "Premium-GT-Lenkrad in Rennsport-Qualität mit sehr gutem Grip.",
+          "why_value": "Hochwertig, aber klar im oberen Preisbereich.",
+          "specs": [
+            "Carbon",
+            "Nur PC"
+          ],
+          "url": "https://www.cubecontrols.com",
+          "image": ""
+        },
+        {
+          "id": "simucube-tahko-gt-21",
+          "brand": "Simucube",
+          "name": "Tahko GT-21",
+          "price": 789,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 88,
+          "value": 64,
+          "why_performance": "Kabelloses GT-Lenkrad von Simucube mit magnetischen Paddles, perfekt für Simucube-Basen.",
+          "why_value": "Ideal, wenn du schon eine Simucube-Basis hast. Sonst gibt es günstigere Alternativen.",
+          "specs": [
+            "Kabellos (Simucube)",
+            "Magnet-Paddles",
+            "Nur PC"
+          ],
+          "url": "https://simucube.com/en-us/products/tahko"
+        },
+        {
+          "id": "moza-gs-v2p",
+          "brand": "Moza",
+          "name": "GS V2P",
+          "price": 499,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 84,
+          "value": 82,
+          "why_performance": "Geschmiedetes Carbon, Dual-Clutch und 10 programmierbare Tasten. Oft als bestes GT-Lenkrad für ambitionierte Fahrer genannt.",
+          "why_value": "Viel Ausstattung für deutlich weniger Geld als die Premium-Marken.",
+          "specs": [
+            "Forged Carbon",
+            "Dual-Clutch",
+            "Moza-Schnellwechsel"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "simagic-gt-neo",
+          "brand": "Simagic",
+          "name": "GT Neo",
+          "price": 279,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 76,
+          "value": 90,
+          "why_performance": "Gutes GT-Lenkrad mit LED-Anzeige und solider Haptik.",
+          "why_value": "Wird oft als Preis-Leistungs-Sieger bei GT-Lenkrädern genannt.",
+          "specs": [
+            "LED-Anzeige",
+            "Nur PC"
+          ],
+          "url": "https://simagic.com",
+          "image": ""
+        },
+        {
+          "id": "moza-ks",
+          "brand": "Moza",
+          "name": "KS",
+          "price": 219,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 72,
+          "value": 88,
+          "why_performance": "300-mm-Butterfly-Lenkrad, leicht und vielseitig für GT-Autos.",
+          "why_value": "Günstiger Einstieg in ein vollwertiges GT-Lenkrad.",
+          "specs": [
+            "300 mm",
+            "Butterfly-Form",
+            "Nur PC"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "fanatec-csl-elite-mclaren-gt3-v2",
+          "brand": "Fanatec",
+          "name": "CSL Elite McLaren GT3 V2",
+          "price": 189,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 68,
+          "value": 86,
+          "why_performance": "Offizielle McLaren-GT3-Replika mit zwei analogen Kupplungspaddles.",
+          "why_value": "Günstig und läuft auf PC, Xbox und mit PS-fähiger Fanatec-Basis auch auf PlayStation.",
+          "specs": [
+            "GT3-Replika",
+            "Analoge Paddles",
+            "Xbox-lizenziert"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        },
+        {
+          "id": "moza-esx",
+          "brand": "Moza",
+          "name": "ESX",
+          "price": 129,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 58,
+          "value": 80,
+          "why_performance": "Einfaches rundes Lenkrad, offiziell Xbox-lizenziert.",
+          "why_value": "Macht jede Moza-Basis Xbox-fähig, daher für Xbox-Fahrer sehr nützlich.",
+          "specs": [
+            "Xbox-lizenziert",
+            "Für alle Moza-Basen"
+          ],
+          "url": "https://mozaracing.com/products/esx-steering-wheel"
+        }
+      ]
+    },
+    {
+      "id": "pedals",
+      "name": "Pedale",
+      "description": "Pedalsets mit Load Cell, Hydraulik oder aktivem Force Feedback",
+      "products": [
+        {
+          "id": "simucube-activepedal-ultimate",
+          "brand": "Simucube",
+          "name": "ActivePedal Ultimate",
+          "price": 2169,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 99,
+          "value": 30,
+          "why_performance": "Aktives Force-Feedback-Pedal: simuliert ABS, Bremsfading und jedes Pedalgefühl per Software. Das Beste, was es gibt.",
+          "why_value": "Preis gilt pro Pedal. Für die meisten Fahrer ist ein Load-Cell-Set viel sinnvoller.",
+          "specs": [
+            "Force Feedback",
+            "Preis pro Pedal",
+            "Nur PC"
+          ],
+          "url": "https://simucube.com/en-gb/activepedal"
+        },
+        {
+          "id": "heusinkveld-ultimate-plus",
+          "brand": "Heusinkveld",
+          "name": "Sim Pedals Ultimate+",
+          "price": 1040,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 93,
+          "value": 62,
+          "why_performance": "Referenz unter den Load-Cell-Pedalen mit optionaler Hydraulik-Dämpfung. Extrem präzise und robust.",
+          "why_value": "Top-Pedale, aber für das Geld bekommst du auch eine sehr gute Wheelbase.",
+          "specs": [
+            "Load Cell",
+            "Hydraulik-Dämpfung",
+            "Nur PC (USB)"
+          ],
+          "url": "https://heusinkveld.com",
+          "image": ""
+        },
+        {
+          "id": "heusinkveld-sprint",
+          "brand": "Heusinkveld",
+          "name": "Sim Pedals Sprint",
+          "price": 459,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 86,
+          "value": 86,
+          "why_performance": "Heusinkveld-Qualität mit Load Cell zum Einstiegspreis der Marke.",
+          "why_value": "Profi-Pedale zum Mittelklasse-Preis, Preis gilt für 2 Pedale.",
+          "specs": [
+            "Load Cell",
+            "2 Pedale",
+            "Nur PC (USB)"
+          ],
+          "url": "https://heusinkveld.com",
+          "image": ""
+        },
+        {
+          "id": "moza-crp2",
+          "brand": "Moza",
+          "name": "CRP2",
+          "price": 349,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 82,
+          "value": 86,
+          "why_performance": "Load-Cell-Pedale aus Carbon und Stahl mit sehr guter Einstellbarkeit.",
+          "why_value": "Starke Load-Cell-Pedale zum fairen Preis (Gas und Bremse, Kupplung separat).",
+          "specs": [
+            "Load Cell",
+            "Gas und Bremse",
+            "Xbox über Moza-Basis"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "asetek-forte-pedals",
+          "brand": "Asetek SimSports",
+          "name": "Forte Sim Racing Pedals",
+          "price": 535,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 83,
+          "value": 70,
+          "why_performance": "Hochwertige Load-Cell-Pedale mit Asetek-typischer Verarbeitung.",
+          "why_value": "Gut, aber teurer als Moza CRP2 oder Heusinkveld Sprint.",
+          "specs": [
+            "Load Cell",
+            "Nur PC"
+          ],
+          "url": "https://www.asetek.com/simsports/",
+          "image": ""
+        },
+        {
+          "id": "simagic-p1000",
+          "brand": "Simagic",
+          "name": "P1000",
+          "price": 439,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 80,
+          "value": 78,
+          "why_performance": "Modulare Load-Cell-Pedale, vielseitig anpassbar.",
+          "why_value": "Solide Wahl, besonders passend zu Simagic-Basen.",
+          "specs": [
+            "Load Cell",
+            "Modular",
+            "Nur PC"
+          ],
+          "url": "https://simagic.com/pages/details-p1000"
+        },
+        {
+          "id": "fanatec-clubsport-pedals-v3",
+          "brand": "Fanatec",
+          "name": "ClubSport Pedals V3",
+          "price": 339,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 78,
+          "value": 84,
+          "why_performance": "Bewährte Load-Cell-Pedale mit Vibrationsmotoren für ABS und Traktion.",
+          "why_value": "Über die Fanatec-Basis auf allen Plattformen nutzbar, daher die beste Konsolen-Wahl.",
+          "specs": [
+            "Load Cell",
+            "Vibrationsmotoren",
+            "Konsole über Fanatec-Basis"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        },
+        {
+          "id": "logitech-g-pro-pedals",
+          "brand": "Logitech G",
+          "name": "PRO Racing Pedals",
+          "price": 379,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 74,
+          "value": 70,
+          "why_performance": "100-kg-Load-Cell-Bremse, tauschbare Federn und Elastomere.",
+          "why_value": "Gute Konsolen-Pedale, aber teurer als die Fanatec ClubSport V3.",
+          "specs": [
+            "Load Cell 100 kg",
+            "Tauschbare Federn"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
+          "image": ""
+        },
+        {
+          "id": "fanatec-csl-pedals-lc",
+          "brand": "Fanatec",
+          "name": "CSL Pedals mit Load Cell Kit",
+          "price": 189,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 66,
+          "value": 86,
+          "why_performance": "Günstiger Einstieg in Load-Cell-Bremsen.",
+          "why_value": "Die günstigste vernünftige Load-Cell-Lösung für Konsolen-Fahrer mit Fanatec-Basis.",
+          "specs": [
+            "Load Cell",
+            "Konsole über Fanatec-Basis"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        },
+        {
+          "id": "logitech-rs-pedals",
+          "brand": "Logitech G",
+          "name": "RS Pedals",
+          "price": 149,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 64,
+          "value": 88,
+          "why_performance": "75-kg-Load-Cell-Bremse zum Einstiegspreis, passend zur RS50.",
+          "why_value": "Sehr günstige Load-Cell-Pedale, die auf allen Plattformen laufen.",
+          "specs": [
+            "Load Cell 75 kg",
+            "PC, PS und Xbox"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "Schalensitz",
+      "description": "Schalensitze zum Montieren auf ein Rig",
+      "products": [
+        {
+          "id": "sparco-evo-l-qrt",
+          "brand": "Sparco",
+          "name": "Evo L QRT",
+          "price": 575,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 86,
+          "value": 76,
+          "why_performance": "Echter Motorsport-Schalensitz aus Glasfaser mit QRT-Technik, hält dich auch bei harten Bremsmanövern fest.",
+          "why_value": "Rennsport-Qualität, die bei Sim-Lab direkt passend für deren Rigs angeboten wird.",
+          "specs": [
+            "Glasfaser",
+            "Grösse L",
+            "Halterungen separat"
+          ],
+          "url": "https://sim-lab.eu/products/sparco-evo-l-qrt-sim-racing-seat"
+        },
+        {
+          "id": "sparco-evo-xl-qrt",
+          "brand": "Sparco",
+          "name": "Evo XL QRT",
+          "price": 640,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 86,
+          "value": 70,
+          "why_performance": "Wie der Evo L QRT, aber für breitere Fahrer.",
+          "why_value": "Etwas teurer als die L-Version, nur nehmen, wenn L zu eng ist.",
+          "specs": [
+            "Glasfaser",
+            "Grösse XL",
+            "Halterungen separat"
+          ],
+          "url": "https://sim-lab.eu/products/sparco-evo-xl-qrt-sim-racing-seat"
+        },
+        {
+          "id": "sim-lab-s1-enduro",
+          "brand": "Sim-Lab",
+          "name": "S1 Enduro",
+          "price": 419,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 80,
+          "value": 82,
+          "why_performance": "Speziell für Sim Racing entwickelter Schalensitz, bequem auch auf langen Stints. Nachfolger des Speed1.",
+          "why_value": "Günstiger als die Sparco-Sitze und für Sim Racing optimiert.",
+          "specs": [
+            "Für lange Sessions",
+            "Halterungen separat"
+          ],
+          "url": "https://sim-lab.eu",
+          "image": ""
+        },
+        {
+          "id": "fanatec-clubsport-seat",
+          "brand": "Fanatec",
+          "name": "ClubSport Seat",
+          "price": 354,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 70,
+          "value": 80,
+          "why_performance": "Solider Sim-Racing-Sitz, passend zum Fanatec ClubSport Cockpit.",
+          "why_value": "Günstigster Sitz in der Liste, gut für ein Fanatec-Setup.",
+          "specs": [
+            "Passt zu Fanatec-Cockpits"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "shifter",
+      "name": "Shifter",
+      "description": "H-Schaltung und sequenzielle Shifter",
+      "products": [
+        {
+          "id": "simagic-q1s",
+          "brand": "Simagic",
+          "name": "Q1S",
+          "price": 229,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 84,
+          "value": 84,
+          "why_performance": "Sequenzieller Shifter mit Planetengetriebe und einstellbarem Dämpfer, sehr knackiges Schaltgefühl.",
+          "why_value": "Hochwertiger sequenzieller Shifter zum Mittelklasse-Preis.",
+          "specs": [
+            "Sequenziell",
+            "Einstellbarer Dämpfer",
+            "Nur PC (USB)"
+          ],
+          "url": "https://simagic.com/pages/details-g1s"
+        },
+        {
+          "id": "fanatec-clubsport-shifter-sq-v15",
+          "brand": "Fanatec",
+          "name": "ClubSport Shifter SQ V1.5",
+          "price": 279,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 80,
+          "value": 78,
+          "why_performance": "Umschaltbar zwischen H-Schaltung und sequenziell, aus Metall.",
+          "why_value": "Zwei Shifter in einem und auf Konsole nutzbar.",
+          "specs": [
+            "H und sequenziell",
+            "Konsole über Fanatec-Basis"
+          ],
+          "url": "https://www.fanatec.com",
+          "image": ""
+        },
+        {
+          "id": "sim-lab-sq1",
+          "brand": "Sim-Lab",
+          "name": "SQ1",
+          "price": 185,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 78,
+          "value": 84,
+          "why_performance": "Robuster sequenzieller Shifter, passt direkt auf Sim-Lab-Rigs.",
+          "why_value": "Günstige sequenzielle Alternative zum Simagic Q1S.",
+          "specs": [
+            "Sequenziell",
+            "Nur PC (USB)"
+          ],
+          "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
+          "image": ""
+        },
+        {
+          "id": "thrustmaster-th8a",
+          "brand": "Thrustmaster",
+          "name": "TH8A",
+          "price": 159,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 72,
+          "value": 86,
+          "why_performance": "Komplett aus Metall, Hall-Sensoren, H-Schaltung mit 7+1 Gängen und sequenzieller Modus.",
+          "why_value": "Der meistempfohlene Shifter: günstig, robust und auf allen Plattformen.",
+          "specs": [
+            "H und sequenziell",
+            "Metall",
+            "Hall-Sensoren"
+          ],
+          "url": "https://www.thrustmaster.com",
+          "image": ""
+        },
+        {
+          "id": "moza-hgp",
+          "brand": "Moza",
+          "name": "HGP",
+          "price": 149,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 72,
+          "value": 86,
+          "why_performance": "H-Schaltung mit 7 Gängen plus Rückwärtsgang und automatischem Zwischengas beim Runterschalten.",
+          "why_value": "Günstige, gute H-Schaltung für Moza-Fahrer.",
+          "specs": [
+            "H-Schaltung 7+R",
+            "Zwischengas-Funktion",
+            "Xbox über Moza-Basis"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "moza-sgp",
+          "brand": "Moza",
+          "name": "SGP",
+          "price": 129,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 68,
+          "value": 84,
+          "why_performance": "Einfacher sequenzieller Shifter für das Moza-Ökosystem.",
+          "why_value": "Günstigster sequenzieller Shifter in der Liste.",
+          "specs": [
+            "Sequenziell",
+            "Xbox über Moza-Basis"
+          ],
+          "url": "https://mozaracing.com/collections/shop",
+          "image": ""
+        },
+        {
+          "id": "thrustmaster-th8s",
+          "brand": "Thrustmaster",
+          "name": "TH8S",
+          "price": 99,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 60,
+          "value": 84,
+          "why_performance": "Einfache H-Schaltung ohne sequenziellen Modus.",
+          "why_value": "Gute Wahl, wenn du nur eine H-Schaltung willst und wenig ausgeben möchtest.",
+          "specs": [
+            "Nur H-Schaltung"
+          ],
+          "url": "https://www.thrustmaster.com",
+          "image": ""
+        },
+        {
+          "id": "logitech-driving-force-shifter",
+          "brand": "Logitech G",
+          "name": "Driving Force Shifter",
+          "price": 55,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 45,
+          "value": 70,
+          "why_performance": "Einfache 6+R-Schaltung für Logitech-Lenkräder.",
+          "why_value": "Sehr günstig. Mit dem Racing Adapter an der RS50 läuft er aber nur am PC.",
+          "specs": [
+            "H-Schaltung 6+R",
+            "Für Logitech-Lenkräder"
+          ],
+          "url": "https://logitechg.com/en-ch/products/driving/driving-force-shifter.html"
+        }
+      ]
+    },
+    {
+      "id": "handbrake",
+      "name": "Handbremse",
+      "description": "Handbremsen für Rally und Drift",
+      "products": [
+        {
+          "id": "heusinkveld-handbrake-v2",
+          "brand": "Heusinkveld",
+          "name": "Sim Handbrake V2",
+          "price": 319,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 92,
+          "value": 74,
+          "why_performance": "Gilt als beste Handbremse für Rally und Drift: echte Load Cell, einstellbare Kraft, komplett aus Aluminium.",
+          "why_value": "Premium-Preis, dafür die Referenz in ihrer Klasse.",
+          "specs": [
+            "Load Cell",
+            "Aluminium",
+            "Nur PC (USB)"
+          ],
+          "url": "https://heusinkveld.com",
+          "image": ""
+        },
+        {
+          "id": "sim-lab-xb1",
+          "brand": "Sim-Lab",
+          "name": "XB1 Loadcell",
+          "price": 189,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 86,
+          "value": 90,
+          "why_performance": "Präzise Load-Cell-Handbremse, die direkt in Sim-Lab-Rigs passt.",
+          "why_value": "Load Cell für deutlich weniger Geld als die Heusinkveld.",
+          "specs": [
+            "Load Cell",
+            "USB",
+            "Nur PC"
+          ],
+          "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
+          "image": ""
+        },
+        {
+          "id": "fanatec-clubsport-handbrake-v2",
+          "brand": "Fanatec",
+          "name": "ClubSport Handbrake V2",
+          "price": 189,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 80,
+          "value": 84,
+          "why_performance": "Load-Cell-Handbremse, misst die Zugkraft statt nur den Hebelweg.",
+          "why_value": "Die beste Handbremse für Konsole, wenn du eine Fanatec-Basis hast.",
+          "specs": [
+            "Load Cell",
+            "Konsole über Fanatec-Basis"
+          ],
+          "url": "https://www.fanatec.com/us/en/p/add-ons/crd-9050002-ww/clubsport-handbrake"
+        },
+        {
+          "id": "thrustmaster-tss-sparco",
+          "brand": "Thrustmaster",
+          "name": "TSS Handbrake Sparco Mod+",
+          "price": 229,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 72,
+          "value": 68,
+          "why_performance": "Kombinierte Handbremse und sequenzieller Shifter mit Sparco-Design.",
+          "why_value": "Funktioniert auf allen Plattformen, ist aber für die gebotene Technik eher teuer.",
+          "specs": [
+            "Handbremse + Shifter",
+            "Alle Plattformen"
+          ],
+          "url": "https://www.thrustmaster.com",
+          "image": ""
+        },
+        {
+          "id": "moza-hbp",
+          "brand": "Moza",
+          "name": "HBP",
+          "price": 99,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 66,
+          "value": 88,
+          "why_performance": "Kontaktloser Hochpräzisions-Sensor, horizontal oder vertikal montierbar.",
+          "why_value": "Die günstigste gute Handbremse, kostet etwa halb so viel wie die Load-Cell-Modelle.",
+          "specs": [
+            "Kontaktloser Sensor",
+            "Xbox über Moza-Basis"
+          ],
+          "url": "https://eu.mozaracing.com/products/hbp-handbrake"
+        }
+      ]
+    },
+    {
+      "id": "bundle",
+      "name": "Komplettsets",
+      "description": "Pakete aus Wheelbase, Lenkrad und Pedalen",
+      "products": [
+        {
+          "id": "simagic-evo-pro-gt-neo-p1000",
+          "brand": "Simagic",
+          "name": "Alpha EVO Pro + GT Neo + P1000",
+          "price": 1449,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 86,
+          "value": 82,
+          "why_performance": "18-Nm-Basis, gutes GT-Lenkrad und Load-Cell-Pedale: ein komplettes Mittel- bis Oberklasse-Setup.",
+          "why_value": "Im Paket deutlich günstiger als einzeln gekauft.",
+          "specs": [
+            "18 Nm",
+            "GT-Lenkrad",
+            "Load-Cell-Pedale",
+            "Nur PC"
+          ],
+          "url": "https://simagic.com",
+          "image": ""
+        },
+        {
+          "id": "logitech-rs50-rs-pedals",
+          "brand": "Logitech G",
+          "name": "RS50 System + RS Pedals",
+          "price": 699,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 72,
+          "value": 84,
+          "why_performance": "8 Nm Direct Drive mit TRUEFORCE, rundem Lenkrad und Load-Cell-Pedalen.",
+          "why_value": "Das stärkste Gesamtpaket für Konsole in dieser Preisklasse.",
+          "specs": [
+            "8 Nm",
+            "Load-Cell-Bremse",
+            "PS- oder Xbox-Version (jeweils mit PC)"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system"
+        },
+        {
+          "id": "moza-r5s-pro",
+          "brand": "Moza",
+          "name": "R5S Pro Racing Simulator",
+          "price": 469,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 66,
+          "value": 90,
+          "why_performance": "6 Nm Direct Drive mit ES-Pro-Lenkrad und SR-P-Lite2-Pedalen, offiziell PlayStation-lizenziert.",
+          "why_value": "Neu seit 10.12.2026 und das günstigste Direct-Drive-Komplettset für PlayStation.",
+          "specs": [
+            "6 Nm",
+            "Inkl. Pedale und Tischklemme",
+            "PS5/PS4 und PC"
+          ],
+          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup"
+        },
+        {
+          "id": "fanatec-csl-dd-mclaren-starter-kit",
+          "brand": "Fanatec",
+          "name": "CSL DD McLaren Starter Kit",
+          "price": 449,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 64,
+          "value": 86,
+          "why_performance": "CSL DD (5 Nm, mit Boost Kit 8 Nm), McLaren-GT3-V2-Lenkrad und CSL Pedals.",
+          "why_value": "Günstiger Einstieg ins grosse Fanatec-Ökosystem für Xbox und PC.",
+          "specs": [
+            "5 Nm (8 Nm mit Boost Kit)",
+            "Xbox und PC"
+          ],
+          "url": "https://fanatec.com/eu-en/ready2race/csl-dd-mclaren-starter-kit-for-xbox-pc"
+        },
+        {
+          "id": "turtle-beach-velocityone-race",
+          "brand": "Turtle Beach",
+          "name": "VelocityOne Race",
+          "price": 449,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 62,
+          "value": 78,
+          "why_performance": "7,2 Nm Direct Drive mit drei Pedalen inklusive Load-Cell-Bremse, Xbox-lizenziert.",
+          "why_value": "Viel Ausstattung für Xbox. Im Angebot oft deutlich günstiger.",
+          "specs": [
+            "7,2 Nm",
+            "Load-Cell-Bremse",
+            "Xbox und PC"
+          ],
+          "url": "https://www.turtlebeach.com",
+          "image": ""
+        },
+        {
+          "id": "thrustmaster-t598",
+          "brand": "Thrustmaster",
+          "name": "T598",
+          "price": 449,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 58,
+          "value": 80,
+          "why_performance": "5 Nm Direct Drive mit integriertem Display und Pedalen.",
+          "why_value": "Günstiges Direct-Drive-Set für PlayStation, aber mit weniger Kraft als die RS50.",
+          "specs": [
+            "5 Nm",
+            "Inkl. Pedale",
+            "PS5 und PC"
+          ],
+          "url": "https://www.thrustmaster.com",
+          "image": ""
+        },
+        {
+          "id": "moza-r3-xbox",
+          "brand": "Moza",
+          "name": "R3 Racing Bundle (Xbox & PC)",
+          "price": 439,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 54,
+          "value": 84,
+          "why_performance": "3,9 Nm Direct Drive mit Xbox-lizenziertem ESX-Lenkrad und Pedalen. Später auf andere Moza-Lenkräder aufrüstbar.",
+          "why_value": "Günstigster echter Direct-Drive-Einstieg für Xbox.",
+          "specs": [
+            "3,9 Nm",
+            "Inkl. ESX-Lenkrad und Pedale",
+            "Xbox und PC"
+          ],
+          "url": "https://mozaracing.com/products/r3-racing-bundle-xbox"
+        },
+        {
+          "id": "logitech-g923",
+          "brand": "Logitech G",
+          "name": "G923",
+          "price": 249,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 42,
+          "value": 74,
+          "why_performance": "Zahnrad-Lenkrad mit TRUEFORCE und Pedalen. Kein Direct Drive, daher deutlich weniger Gefühl.",
+          "why_value": "Das beliebteste Budget-Set für alle Plattformen.",
+          "specs": [
+            "Zahnradantrieb",
+            "Inkl. Pedale",
+            "PS- oder Xbox-Version (jeweils mit PC)"
+          ],
+          "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}

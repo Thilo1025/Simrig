@@ -1,0 +1,221 @@
+:root {
+  --bg: #0f1115;
+  --card: #181b22;
+  --card-2: #20242d;
+  --line: #2a2f3a;
+  --text: #f2f3f5;
+  --muted: #9aa1ad;
+  --accent: #ff4d2e;
+  --accent-2: #ff9a1f;
+  --gold: #f5c542;
+  --silver: #c9ced6;
+  --bronze: #d08a52;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+button, input { font: inherit; color: inherit; }
+
+/* Kopfbereich mit den beiden Schaltern */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 17, 21, 0.92);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid var(--line);
+  padding: calc(env(safe-area-inset-top) + 10px) 14px 10px;
+}
+
+.title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.updated { color: var(--muted); font-size: 12px; white-space: nowrap; }
+
+.seg {
+  display: flex;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+}
+.seg + .seg { margin-top: 7px; }
+
+.seg button {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  padding: 7px 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.seg button[aria-pressed="true"] {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+
+/* Liste */
+main { padding: 6px 14px 8px; }
+
+.state { color: var(--muted); text-align: center; padding: 40px 0; }
+
+.cat { margin-top: 18px; }
+
+.cat-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.cat-head h2 { margin: 0; font-size: 19px; letter-spacing: -0.01em; }
+.cat-desc { margin: 1px 0 0; color: var(--muted); font-size: 12px; }
+
+.budget {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 4px 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.budget input {
+  width: 64px;
+  border: 0;
+  background: transparent;
+  font-size: 16px; /* ab 16px zoomt Safari beim Antippen nicht */
+  text-align: right;
+  outline: none;
+  padding: 0;
+}
+.budget input::placeholder { color: #5d6370; }
+.budget:focus-within { border-color: var(--accent-2); }
+
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+
+.card {
+  display: flex;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 11px;
+}
+
+.thumb {
+  position: relative;
+  flex-shrink: 0;
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+.thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.thumb .ph {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--card-2), #2c3240);
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 13px;
+  text-align: center;
+  padding: 6px;
+  line-height: 1.15;
+}
+
+.rank {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+  color: #1a1a1a;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+.rank.r1 { background: var(--gold); }
+.rank.r2 { background: var(--silver); }
+.rank.r3 { background: var(--bronze); }
+
+.body { min-width: 0; flex: 1; }
+
+.brand { color: var(--muted); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.name-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.card h3 { margin: 0; font-size: 16px; line-height: 1.25; }
+.price { flex-shrink: 0; font-weight: 700; color: var(--accent-2); font-size: 14px; white-space: nowrap; }
+
+.why { margin: 5px 0 6px; font-size: 13.5px; color: #d6d9de; }
+
+.specs { list-style: none; margin: 0 0 7px; padding: 0; display: flex; flex-wrap: wrap; gap: 5px; }
+.specs li {
+  font-size: 11.5px;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 6px;
+  color: #c3c8d0;
+}
+
+.link { color: var(--accent-2); font-size: 13px; font-weight: 600; text-decoration: none; }
+.link:active { opacity: 0.6; }
+
+.empty {
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  color: var(--muted);
+  font-size: 13.5px;
+  text-align: center;
+}
+
+.foot {
+  padding: 18px 14px 26px;
+  color: #6c7380;
+  font-size: 11.5px;
+  text-align: center;
+}
