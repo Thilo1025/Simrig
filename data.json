@@ -185,7 +185,8 @@
             "5 Jahre Garantie",
             "Nur PC"
           ],
-          "url": "https://simucube.com/en-us/simucube-3-ultimate/"
+          "url": "https://simucube.com/en-us/simucube-3-ultimate/",
+          "image": "https://simucube.com/cdn/shop/files/SC3ULT-1.webp?v=1780555939"
         },
         {
           "id": "simucube-3-pro",
@@ -205,7 +206,8 @@
             "3 Jahre Garantie",
             "Nur PC"
           ],
-          "url": "https://simucube.com/pages/simucube-3"
+          "url": "https://simucube.com/pages/simucube-3",
+          "image": "https://simucube.com/cdn/shop/files/seo-thumbnail.png?v=1790338519"
         },
         {
           "id": "simucube-3-sport",
@@ -225,7 +227,8 @@
             "3 Jahre Garantie",
             "Nur PC"
           ],
-          "url": "https://simucube.com/pages/simucube-3"
+          "url": "https://simucube.com/pages/simucube-3",
+          "image": "https://simucube.com/cdn/shop/files/seo-thumbnail.png?v=1790338519"
         },
         {
           "id": "fanatec-clubsport-dd-plus",
@@ -246,7 +249,8 @@
             "PS5/PS4 und PC",
             "Xbox nur mit Xbox-Lenkrad"
           ],
-          "url": "https://www.fanatec.com/eu/en/p/wheel-bases/cs_dd+_eu/clubsport-dd-plus"
+          "url": "https://www.fanatec.com/eu/en/p/wheel-bases/cs_dd+_eu/clubsport-dd-plus",
+          "image": "https://res.cloudinary.com/fanatec-pwa/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_96/products/Wheel-Bases/CS_DD-P/CS_DD-P-01.png"
         },
         {
           "id": "moza-r16s-ultra",
@@ -267,7 +271,8 @@
             "PS5/PS4 und PC",
             "Xbox mit Moza-ESX-Lenkrad"
           ],
-          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup"
+          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
+          "image": "https://mozaracing.com/cdn/shop/articles/moza-ps-launch-pr-01-lineup.png?v=1796908271"
         },
         {
           "id": "simagic-alpha-evo-pro",
@@ -285,7 +290,8 @@
             "18 Nm",
             "Nur PC"
           ],
-          "url": "https://simagic.com/blogs/news/alpha-evo-series-out-now-html"
+          "url": "https://simagic.com/blogs/news/alpha-evo-series-out-now-html",
+          "image": "https://simagic.com/cdn/shop/articles/Banner_extended_f2a622b7-c331-47ab-83b7-cbc1f70e9e75.jpg?v=1746834862&width=2048"
         },
         {
           "id": "moza-r9-v3",
@@ -325,7 +331,8 @@
             "Inkl. Lenkrad",
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
-          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system"
+          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
+          "image": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/homepage/logitechg-global-og-image.png"
         },
         {
           "id": "fanatec-gt-dd-pro",
@@ -344,7 +351,8 @@
             "8 Nm",
             "PS5/PS4 und PC"
           ],
-          "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us"
+          "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us",
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_96/products/Wheel-Bases/CRD-9020006/CRD-9020006_01.png"
         }
       ]
     },
@@ -467,7 +475,8 @@
             "2,7\" OLED",
             "PS mit ClubSport DD+ / GT DD Pro"
           ],
-          "url": "https://www.fanatec.com/eu/en/p/steering-wheels/CRD-9020019-WW/clubsport-formula-v3"
+          "url": "https://www.fanatec.com/eu/en/p/steering-wheels/CRD-9020019-WW/clubsport-formula-v3",
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_96/products/Steering-Wheels/CRD-9020019-WW/CRD-9020019-WW-01.png"
         },
         {
           "id": "thrustmaster-sf1000",
@@ -552,7 +561,8 @@
             "Magnet-Paddles",
             "Nur PC"
           ],
-          "url": "https://simucube.com/en-us/products/tahko"
+          "url": "https://simucube.com/en-us/products/tahko",
+          "image": "https://simucube.com/cdn/shop/files/ST-TAHKOORANGE-1-FRONT_19480dd9-e322-4aea-93d2-02604e0e1f50.webp?v=1780556089"
         },
         {
           "id": "moza-gs-v2p",
@@ -652,7 +662,8 @@
             "Xbox-lizenziert",
             "Für alle Moza-Basen"
           ],
-          "url": "https://mozaracing.com/products/esx-steering-wheel"
+          "url": "https://mozaracing.com/products/esx-steering-wheel",
+          "image": "https://mozaracing.com/cdn/shop/files/MOZA_ESX_Steering_Wheel_0803-1.png?v=1785733473"
         }
       ]
     },
@@ -678,7 +689,8 @@
             "Preis pro Pedal",
             "Nur PC"
           ],
-          "url": "https://simucube.com/en-gb/activepedal"
+          "url": "https://simucube.com/en-gb/activepedal",
+          "image": "https://simucube.com/cdn/shop/collections/16f368814b484c663685651720cfce849cee581d.png?v=1781859127"
         },
         {
           "id": "heusinkveld-ultimate-plus",
@@ -777,7 +789,8 @@
             "Modular",
             "Nur PC"
           ],
-          "url": "https://simagic.com/pages/details-p1000"
+          "url": "https://simagic.com/pages/details-p1000",
+          "image": "https://simagic.com/cdn/shop/files/4_3ae19250-10f0-493e-8812-391a385e3ad5.webp?v=1694168812&width=2048"
         },
         {
           "id": "fanatec-clubsport-pedals-v3",
@@ -890,7 +903,8 @@
             "Grösse L",
             "Halterungen separat"
           ],
-          "url": "https://sim-lab.eu/products/sparco-evo-l-qrt-sim-racing-seat"
+          "url": "https://sim-lab.eu/products/sparco-evo-l-qrt-sim-racing-seat",
+          "image": ""
         },
         {
           "id": "sparco-evo-xl-qrt",
@@ -911,7 +925,8 @@
             "Grösse XL",
             "Halterungen separat"
           ],
-          "url": "https://sim-lab.eu/products/sparco-evo-xl-qrt-sim-racing-seat"
+          "url": "https://sim-lab.eu/products/sparco-evo-xl-qrt-sim-racing-seat",
+          "image": "https://sim-lab.eu/cdn/shop/collections/Sim_seats.jpg?v=1748526298"
         },
         {
           "id": "sim-lab-s1-enduro",
@@ -978,7 +993,8 @@
             "Einstellbarer Dämpfer",
             "Nur PC (USB)"
           ],
-          "url": "https://simagic.com/pages/details-g1s"
+          "url": "https://simagic.com/pages/details-g1s",
+          "image": "https://simagic.com/cdn/shop/files/4_3ae19250-10f0-493e-8812-391a385e3ad5.webp?v=1694168812&width=2048"
         },
         {
           "id": "fanatec-clubsport-shifter-sq-v15",
@@ -1121,7 +1137,8 @@
             "H-Schaltung 6+R",
             "Für Logitech-Lenkräder"
           ],
-          "url": "https://logitechg.com/en-ch/products/driving/driving-force-shifter.html"
+          "url": "https://logitechg.com/en-ch/products/driving/driving-force-shifter.html",
+          "image": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/homepage/logitechg-global-og-image.png"
         }
       ]
     },
@@ -1188,7 +1205,8 @@
             "Load Cell",
             "Konsole über Fanatec-Basis"
           ],
-          "url": "https://www.fanatec.com/us/en/p/add-ons/crd-9050002-ww/clubsport-handbrake"
+          "url": "https://www.fanatec.com/us/en/p/add-ons/crd-9050002-ww/clubsport-handbrake",
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_96/products/Add-ons/CS_HB_V2/CS_HB_V2-01.png"
         },
         {
           "id": "thrustmaster-tss-sparco",
@@ -1228,7 +1246,8 @@
             "Kontaktloser Sensor",
             "Xbox über Moza-Basis"
           ],
-          "url": "https://eu.mozaracing.com/products/hbp-handbrake"
+          "url": "https://eu.mozaracing.com/products/hbp-handbrake",
+          "image": "https://eu.mozaracing.com/cdn/shop/files/MOZA-HBP-Handbrake-1.webp?v=1767606077"
         }
       ]
     },
@@ -1277,7 +1296,8 @@
             "Load-Cell-Bremse",
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
-          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system"
+          "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
+          "image": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/homepage/logitechg-global-og-image.png"
         },
         {
           "id": "moza-r5s-pro",
@@ -1297,7 +1317,8 @@
             "Inkl. Pedale und Tischklemme",
             "PS5/PS4 und PC"
           ],
-          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup"
+          "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
+          "image": "https://mozaracing.com/cdn/shop/articles/moza-ps-launch-pr-01-lineup.png?v=1796908271"
         },
         {
           "id": "fanatec-csl-dd-mclaren-starter-kit",
@@ -1316,7 +1337,8 @@
             "5 Nm (8 Nm mit Boost Kit)",
             "Xbox und PC"
           ],
-          "url": "https://fanatec.com/eu-en/ready2race/csl-dd-mclaren-starter-kit-for-xbox-pc"
+          "url": "https://fanatec.com/eu-en/ready2race/csl-dd-mclaren-starter-kit-for-xbox-pc",
+          "image": ""
         },
         {
           "id": "turtle-beach-velocityone-race",
@@ -1378,7 +1400,8 @@
             "Inkl. ESX-Lenkrad und Pedale",
             "Xbox und PC"
           ],
-          "url": "https://mozaracing.com/products/r3-racing-bundle-xbox"
+          "url": "https://mozaracing.com/products/r3-racing-bundle-xbox",
+          "image": "https://mozaracing.com/cdn/shop/files/R3_Xbox_PC-1_0803.png?v=1785732946"
         },
         {
           "id": "logitech-g923",
