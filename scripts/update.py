@@ -296,7 +296,7 @@ def run_research(data: dict, today: str) -> bool:
     if updated == 0:
         print("FEHLER: Keine Kategorie konnte aktualisiert werden.")
         sys.exit(1)
-    data["updated"] = today
+    data["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data["source"] = f"Automatische KI-Recherche ({MODEL}), {updated} von {len(data['categories'])} Kategorien aktualisiert."
     return True
 

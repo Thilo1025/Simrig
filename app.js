@@ -171,10 +171,13 @@ function setupSegment(id, key) {
 }
 
 function formatDate(iso) {
-  const date = new Date(`${iso}T12:00:00`);
-  return Number.isNaN(date.getTime())
-    ? iso
-    : new Intl.DateTimeFormat("de-CH", { day: "2-digit", month: "2-digit", year: "numeric" }).format(date);
+  // "2026-12-19T13:05:00Z" zeigt Datum und Uhrzeit (Schweizer Zeit), "2026-12-19" nur das Datum.
+  const hasTime = String(iso).includes("T");
+  const date = new Date(hasTime ? iso : `${iso}T12:00:00`);
+  if (Number.isNaN(date.getTime())) return iso;
+  const options = { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Europe/Zurich" };
+  if (hasTime) Object.assign(options, { hour: "2-digit", minute: "2-digit" });
+  return new Intl.DateTimeFormat("de-CH", options).format(date);
 }
 
 async function init() {
