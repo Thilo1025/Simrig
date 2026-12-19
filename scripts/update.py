@@ -84,7 +84,7 @@ Arbeitsweise:
 - value (0-100): Preis-Leistung innerhalb der Kategorie. Hoch, wenn man für den Preis ungewöhnlich viel bekommt.
 - why_performance und why_value: je 1-2 kurze, konkrete Sätze auf Deutsch (Schweizer Schreibweise, also "ss" statt "ß"), warum das Produkt bei Performance bzw. Preis-Leistung so eingestuft ist.
 - specs: 2-4 kurze Stichworte auf Deutsch mit den wichtigsten Daten (z. B. Drehmoment, Load Cell, Plattform-Bedingungen).
-- details: technische Daten für den Vergleich in der App, als Objekt mit genau den Feldnamen, die für die Kategorie genannt sind (DETAIL_FIELDS), in dieser Reihenfolge. Werte kurz mit Einheit, z. B. "300 mm", "25 Nm", "Load Cell, 120 kg". Ein Feld, das du nicht verlässlich findest, lässt du weg; nichts erfinden.
+- details: technische Daten für den Vergleich in der App, als Objekt mit genau den Feldnamen, die für die Kategorie genannt sind (DETAIL_FIELDS), in dieser Reihenfolge. Werte kurz mit Einheit, z. B. "300 mm", "25 Nm", "Load Cell, 120 kg". Ein Feld, das du nicht verlässlich findest, lässt du weg; nichts erfinden. Bereits vorhandene details eines Produkts übernimmst du und ergänzt oder korrigierst sie nur; lösche keine vorhandenen Werte, ausser sie sind nachweislich falsch.
 - url: offizielle Produktseite des Herstellers. Nur wenn es keine gibt, die Startseite des Herstellers.
 - brand und name getrennt angeben, z. B. brand "Simucube", name "Simucube 3 Pro".
 
