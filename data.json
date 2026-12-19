@@ -28,7 +28,7 @@
             "GT- und Formel-Position"
           ],
           "url": "https://sim-lab.eu",
-          "image": "https://sim-lab.eu/products/p1x-pro-sim-racing-cockpit"
+          "image": "https://simufy.com/en/products/p1x-pro-sim-racing-cockpit"
         },
         {
           "id": "alpine-racing-trx-v2",
@@ -50,7 +50,7 @@
             "Sehr hohe Steifigkeit"
           ],
           "url": "https://trakracer.com",
-          "image": "images/alpine-racing-trx-v2.webp"
+          "image": "https://trakracer.com.au/products/racing-trx-v2-black"
         },
         {
           "id": "trak-racer-tr160",
@@ -72,7 +72,7 @@
             "Viel Zubehör verfügbar"
           ],
           "url": "https://trakracer.com",
-          "image": "https://trakracer.com/products/tr160s-racing-simulator"
+          "image": "https://trakracer.com.au/products/tr160s-base-frame-black"
         },
         {
           "id": "fanatec-clubsport-gt-cockpit",
@@ -93,7 +93,7 @@
             "GT-Sitzposition"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-clubsport-gt-cockpit.webp"
+          "image": "https://www.fanatec.com/eu/en/p/cockpits/cs_gt_c_blk/clubsport-gt-cockpit-black"
         },
         {
           "id": "sim-lab-gt1-evo",
@@ -115,7 +115,7 @@
             "Erweiterbar"
           ],
           "url": "https://sim-lab.eu",
-          "image": "https://sim-lab.eu/products/gt1-evo-sim-racing-cockpit"
+          "image": "https://thefrenchsimracer.com/en/products/sim-lab-gt1-evo-sim-racing-cockpit"
         },
         {
           "id": "trak-racer-tr80",
@@ -136,7 +136,7 @@
             "Kompakte Bauform"
           ],
           "url": "https://trakracer.com",
-          "image": "images/trak-racer-tr80.webp"
+          "image": "https://trakracer.co.uk/products/tr80-lite-racing-simulator"
         },
         {
           "id": "nlr-f-gt-lite",
@@ -158,7 +158,7 @@
             "Für Einsteiger-Lenkräder"
           ],
           "url": "https://nextlevelracing.com",
-          "image": "images/nlr-f-gt-lite.webp"
+          "image": "https://nextlevelracing.com/products/f-gt-lite/"
         }
       ]
     },
@@ -186,7 +186,7 @@
             "Nur PC"
           ],
           "url": "https://simucube.com/en-us/simucube-3-ultimate/",
-          "image": "images/simucube-3-ultimate.webp"
+          "image": "https://simucube.com/cdn/shop/files/SC3ULT-1.webp?v=1780555939"
         },
         {
           "id": "simucube-3-pro",
@@ -207,7 +207,7 @@
             "Nur PC"
           ],
           "url": "https://simucube.com/pages/simucube-3",
-          "image": "images/simucube-3-pro.webp"
+          "image": "https://simufy.com/en/products/base-simucube-3-pro"
         },
         {
           "id": "simucube-3-sport",
@@ -228,7 +228,7 @@
             "Nur PC"
           ],
           "url": "https://simucube.com/pages/simucube-3",
-          "image": "images/simucube-3-sport.webp"
+          "image": "https://simufy.com/en/products/base-simucube-3-sport"
         },
         {
           "id": "fanatec-clubsport-dd-plus",
@@ -250,7 +250,7 @@
             "Xbox nur mit Xbox-Lenkrad"
           ],
           "url": "https://www.fanatec.com/eu/en/p/wheel-bases/cs_dd+_eu/clubsport-dd-plus",
-          "image": "images/fanatec-clubsport-dd-plus.webp"
+          "image": "https://res.cloudinary.com/fanatec-pwa/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_600/products/Wheel-Bases/CS_DD-P/CS_DD-P-01.png"
         },
         {
           "id": "moza-r16s-ultra",
@@ -272,7 +272,7 @@
             "Xbox mit Moza-ESX-Lenkrad"
           ],
           "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
-          "image": "images/moza-r16s-ultra.webp"
+          "image": "https://mozaracing.com/products/r16s-ultra"
         },
         {
           "id": "simagic-alpha-evo-pro",
@@ -291,7 +291,7 @@
             "Nur PC"
           ],
           "url": "https://simagic.com/blogs/news/alpha-evo-series-out-now-html",
-          "image": "images/simagic-alpha-evo-pro.webp"
+          "image": "https://simagic.com/products/simagic-alpha-evo-wheel-base-9nm-12nm-18nm"
         },
         {
           "id": "moza-r9-v3",
@@ -310,7 +310,7 @@
             "Nur PC (laut Moza-Support)"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-r9-v3.webp"
+          "image": "https://us.mozaracing.com/products/r9-wheelbase"
         },
         {
           "id": "logitech-rs50-system",
@@ -332,7 +332,7 @@
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
           "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
-          "image": "https://www.digitec.ch/en/s1/product/logitech-g-rs50-system-pc-ps4-ps5-game-controllers-60878108"
+          "image": "https://simufy.com/en/products/logitech-g-rs50-pack-8nm-base-y-volante-para-ps-y-pc"
         },
         {
           "id": "fanatec-gt-dd-pro",
@@ -352,7 +352,7 @@
             "PS5/PS4 und PC"
           ],
           "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us",
-          "image": "images/fanatec-gt-dd-pro.webp"
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_600/products/Wheel-Bases/CRD-9020006/CRD-9020006_01.png"
         }
       ]
     },
@@ -379,7 +379,7 @@
             "Nur PC"
           ],
           "url": "https://www.cubecontrols.com",
-          "image": "https://www.cubecontrols.com/product/f-pro-formula-steering-wheel/"
+          "image": "https://simufy.com/en/products/f-pro-steering-wheel"
         },
         {
           "id": "asetek-invicta-formula",
@@ -398,7 +398,7 @@
             "Nur PC"
           ],
           "url": "https://www.asetek.com/simsports/",
-          "image": "https://www.asetek.com/simsports/us/product/invicta-formula-steering-wheel"
+          "image": "https://asetek.com/simsports/product/invicta-formula-steering-wheel/"
         },
         {
           "id": "moza-fsr2",
@@ -418,7 +418,7 @@
             "Nur PC"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-fsr2.webp"
+          "image": "https://mozaracing.com/products/fsr2-formula-wheel"
         },
         {
           "id": "asetek-forte-formula-pro",
@@ -436,7 +436,7 @@
             "Nur PC"
           ],
           "url": "https://www.asetek.com/simsports/",
-          "image": "images/asetek-forte-formula-pro.webp"
+          "image": "https://www.asetek.com/simsports/global/product/forte-formula-pro-steering-wheel/"
         },
         {
           "id": "simagic-fx-pro",
@@ -455,7 +455,7 @@
             "Nur PC"
           ],
           "url": "https://simagic.com",
-          "image": "images/simagic-fx-pro.webp"
+          "image": "https://simufy.com/en/products/volante-simagic-fx-pro"
         },
         {
           "id": "fanatec-clubsport-formula-v3",
@@ -476,7 +476,7 @@
             "PS mit ClubSport DD+ / GT DD Pro"
           ],
           "url": "https://www.fanatec.com/eu/en/p/steering-wheels/CRD-9020019-WW/clubsport-formula-v3",
-          "image": "images/fanatec-clubsport-formula-v3.webp"
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_600/products/Steering-Wheels/CRD-9020019-WW/CRD-9020019-WW-01.png"
         },
         {
           "id": "thrustmaster-sf1000",
@@ -497,7 +497,7 @@
             "Für Thrustmaster-Basen"
           ],
           "url": "https://www.thrustmaster.com",
-          "image": "https://www.thrustmaster.com/products/formula-wheel-add-on-ferrari-sf1000-edition/"
+          "image": "https://simufy.com/en/products/volante-ferrari-sf1000-thrustmaster"
         }
       ]
     },
@@ -523,7 +523,7 @@
             "Nur PC"
           ],
           "url": "https://www.ascher-racing.com",
-          "image": "images/ascher-artura-sport-sc.webp"
+          "image": "https://ascher-racing.com/int/shop/ascher-racing-mclaren-artura-sport"
         },
         {
           "id": "cube-controls-gt-pro-v2",
@@ -542,7 +542,7 @@
             "Nur PC"
           ],
           "url": "https://www.cubecontrols.com",
-          "image": "https://www.cubecontrols.com/product/gt-pro-v2-reparto-corse-suede/"
+          "image": "https://simufy.com/en/products/volante-gt-pro-v2"
         },
         {
           "id": "simucube-tahko-gt-21",
@@ -562,7 +562,7 @@
             "Nur PC"
           ],
           "url": "https://simucube.com/en-us/products/tahko",
-          "image": "images/simucube-tahko-gt-21.webp"
+          "image": "https://simucube.com/cdn/shop/files/ST-TAHKOORANGE-1-FRONT_19480dd9-e322-4aea-93d2-02604e0e1f50.webp?v=1780556089"
         },
         {
           "id": "moza-gs-v2p",
@@ -582,7 +582,7 @@
             "Moza-Schnellwechsel"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-gs-v2p.webp"
+          "image": "https://mozaracing.com/products/gs-v2p-gt-wheel"
         },
         {
           "id": "simagic-gt-neo",
@@ -601,7 +601,7 @@
             "Nur PC"
           ],
           "url": "https://simagic.com",
-          "image": "images/simagic-gt-neo.webp"
+          "image": "https://simagic.com/products/gt-neo"
         },
         {
           "id": "moza-ks",
@@ -621,7 +621,7 @@
             "Nur PC"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-ks.webp"
+          "image": "https://mozaracing.com/products/ks-gt-wheel"
         },
         {
           "id": "fanatec-csl-elite-mclaren-gt3-v2",
@@ -643,7 +643,7 @@
             "Xbox-lizenziert"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-csl-elite-mclaren-gt3-v2.webp"
+          "image": "https://fanatec.com/eu-en/steering-wheels/complete-wheels/csl-elite-steering-wheel-mclaren-gt3-v2"
         },
         {
           "id": "moza-esx",
@@ -663,7 +663,7 @@
             "Für alle Moza-Basen"
           ],
           "url": "https://mozaracing.com/products/esx-steering-wheel",
-          "image": "images/moza-esx.webp"
+          "image": "https://mozaracing.com/cdn/shop/files/MOZA_ESX_Steering_Wheel_0803-1.png?v=1785733473"
         }
       ]
     },
@@ -690,7 +690,7 @@
             "Nur PC"
           ],
           "url": "https://simucube.com/en-gb/activepedal",
-          "image": "images/simucube-activepedal-ultimate.webp"
+          "image": "https://simucube.com/products/simucube-activepedal-ultimate"
         },
         {
           "id": "heusinkveld-ultimate-plus",
@@ -710,7 +710,7 @@
             "Nur PC (USB)"
           ],
           "url": "https://heusinkveld.com",
-          "image": "images/heusinkveld-ultimate-plus.webp"
+          "image": "https://heusinkveld.com/shop/pedals/ultimate-3-pedal-set-black/"
         },
         {
           "id": "heusinkveld-sprint",
@@ -730,7 +730,7 @@
             "Nur PC (USB)"
           ],
           "url": "https://heusinkveld.com",
-          "image": "images/heusinkveld-sprint.webp"
+          "image": "https://heusinkveld.com/shop/sprint-pedals/sprint-3-pedal-set/"
         },
         {
           "id": "moza-crp2",
@@ -751,7 +751,7 @@
             "Xbox über Moza-Basis"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-crp2.webp"
+          "image": "https://mozaracing.com/products/crp2-pedals"
         },
         {
           "id": "asetek-forte-pedals",
@@ -770,7 +770,7 @@
             "Nur PC"
           ],
           "url": "https://www.asetek.com/simsports/",
-          "image": "images/asetek-forte-pedals.webp"
+          "image": "https://www.asetek.com/simsports/webshop/global/product/forte-pedals-brake-and-throttle/"
         },
         {
           "id": "simagic-p1000",
@@ -790,7 +790,7 @@
             "Nur PC"
           ],
           "url": "https://simagic.com/pages/details-p1000",
-          "image": "images/simagic-p1000.webp"
+          "image": "https://simufy.com/en/products/pedales-p1000-simagic"
         },
         {
           "id": "fanatec-clubsport-pedals-v3",
@@ -812,7 +812,7 @@
             "Konsole über Fanatec-Basis"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-clubsport-pedals-v3.webp"
+          "image": "https://www.fanatec.com/us/en/p/pedals/csp_v3/clubsport-pedals-v3"
         },
         {
           "id": "logitech-g-pro-pedals",
@@ -833,7 +833,7 @@
             "Tauschbare Federn"
           ],
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
-          "image": "https://www.digitec.ch/en/s1/product/logitech-g-pro-racing-pedals-black-na-emea-pc-ps4-xbox-series-x-xbox-series-s-ps5-xbox-one-x-xbox-on-22610222"
+          "image": "https://simufy.com/en/products/pedales-logitech-g-pro-celula-de-carga-100kg"
         },
         {
           "id": "fanatec-csl-pedals-lc",
@@ -854,7 +854,7 @@
             "Konsole über Fanatec-Basis"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-csl-pedals-lc.webp"
+          "image": "https://www.fanatec.com/us/en/p/pedals/csl_p_lc/csl_pedals_lc"
         },
         {
           "id": "logitech-rs-pedals",
@@ -875,7 +875,7 @@
             "PC, PS und Xbox"
           ],
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
-          "image": "https://www.galaxus.ch/de/s1/product/logitech-g-rs-pedals-pc-playstation-classic-gaming-controller-62199814"
+          "image": "https://www.jbhifi.com.au/products/logitech-g-rs-pedals"
         }
       ]
     },
@@ -904,7 +904,7 @@
             "Halterungen separat"
           ],
           "url": "https://sim-lab.eu/products/sparco-evo-l-qrt-sim-racing-seat",
-          "image": "images/sparco-evo-l-qrt.webp"
+          "image": "https://gperformance.eu/products/sparco-evo-l-qrt-gaming"
         },
         {
           "id": "sparco-evo-xl-qrt",
@@ -926,7 +926,7 @@
             "Halterungen separat"
           ],
           "url": "https://sim-lab.eu/products/sparco-evo-xl-qrt-sim-racing-seat",
-          "image": "images/sparco-evo-xl-qrt.webp"
+          "image": "https://simracewebshop.com/products/sparco-evo-qrt-fia-seat-black"
         },
         {
           "id": "sim-lab-s1-enduro",
@@ -947,7 +947,7 @@
             "Halterungen separat"
           ],
           "url": "https://sim-lab.eu",
-          "image": "https://sim-lab.eu/products/s1-enduro-gt-seat"
+          "image": "https://thefrenchsimracer.com/en/products/sim-lab-s1-enduro-sim-racing-bucket-seat"
         },
         {
           "id": "fanatec-clubsport-seat",
@@ -967,7 +967,7 @@
             "Passt zu Fanatec-Cockpits"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-clubsport-seat.webp"
+          "image": "https://www.fanatec.com/us/en/p/cockpits/crd-9010003-ww/gt-cockpit-seat-black"
         }
       ]
     },
@@ -994,7 +994,7 @@
             "Nur PC (USB)"
           ],
           "url": "https://simagic.com/pages/details-g1s",
-          "image": "images/simagic-q1s.webp"
+          "image": "https://simagic.com/products/sequential-shifter-q1s"
         },
         {
           "id": "fanatec-clubsport-shifter-sq-v15",
@@ -1015,7 +1015,7 @@
             "Konsole über Fanatec-Basis"
           ],
           "url": "https://www.fanatec.com",
-          "image": "images/fanatec-clubsport-shifter-sq-v15.webp"
+          "image": "https://www.fanatec.com/us/en/p/add-ons/crd-9040002-ww/clubsport-shifter-sq"
         },
         {
           "id": "sim-lab-sq1",
@@ -1034,7 +1034,7 @@
             "Nur PC (USB)"
           ],
           "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
-          "image": "images/sim-lab-sq1.webp"
+          "image": "https://sim-lab.eu/products/sequential-shifter-sq1"
         },
         {
           "id": "thrustmaster-th8a",
@@ -1056,7 +1056,7 @@
             "Hall-Sensoren"
           ],
           "url": "https://www.thrustmaster.com",
-          "image": "https://www.thrustmaster.com/en-us/products/th8a-shifter-add-on/"
+          "image": "https://simufy.com/en/products/th8a-shifter-add-on"
         },
         {
           "id": "moza-hgp",
@@ -1077,7 +1077,7 @@
             "Xbox über Moza-Basis"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-hgp.webp"
+          "image": "https://us.mozaracing.com/products/hgp-shifter"
         },
         {
           "id": "moza-sgp",
@@ -1097,7 +1097,7 @@
             "Xbox über Moza-Basis"
           ],
           "url": "https://mozaracing.com/collections/shop",
-          "image": "images/moza-sgp.webp"
+          "image": "https://mozaracing.com/products/sgp-shifter"
         },
         {
           "id": "thrustmaster-th8s",
@@ -1117,7 +1117,7 @@
             "Nur H-Schaltung"
           ],
           "url": "https://www.thrustmaster.com",
-          "image": "https://www.thrustmaster.com/products/th8s-shifter-add-on/"
+          "image": "https://simufy.com/en/products/th8s-shifter-add-on"
         },
         {
           "id": "logitech-driving-force-shifter",
@@ -1138,7 +1138,7 @@
             "Für Logitech-Lenkräder"
           ],
           "url": "https://logitechg.com/en-ch/products/driving/driving-force-shifter.html",
-          "image": "https://www.digitec.ch/en/s1/product/logitech-g-driving-force-shifter-for-driving-force-g29-g920-pc-ps4-xbox-one-x-ps5-xbox-series-x-game-5341757"
+          "image": "https://simufy.com/en/products/shifter-logitech-g-driving-force"
         }
       ]
     },
@@ -1165,7 +1165,7 @@
             "Nur PC (USB)"
           ],
           "url": "https://heusinkveld.com",
-          "image": "images/heusinkveld-handbrake-v2.webp"
+          "image": "https://heusinkveld.com/shop/handbrake-shifters/handbrake/"
         },
         {
           "id": "sim-lab-xb1",
@@ -1185,7 +1185,7 @@
             "Nur PC"
           ],
           "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
-          "image": "images/sim-lab-xb1.webp"
+          "image": "https://sim-lab.eu/products/handbrake-xb1-loadcell-sim-racing"
         },
         {
           "id": "fanatec-clubsport-handbrake-v2",
@@ -1206,7 +1206,7 @@
             "Konsole über Fanatec-Basis"
           ],
           "url": "https://www.fanatec.com/us/en/p/add-ons/crd-9050002-ww/clubsport-handbrake",
-          "image": "images/fanatec-clubsport-handbrake-v2.webp"
+          "image": "https://assets.fanatec.com/image/upload/c_fill%2Cg_auto%2Cq_auto%2Cw_600/products/Add-ons/CS_HB_V2/CS_HB_V2-01.png"
         },
         {
           "id": "thrustmaster-tss-sparco",
@@ -1227,7 +1227,7 @@
             "Alle Plattformen"
           ],
           "url": "https://www.thrustmaster.com",
-          "image": "https://www.thrustmaster.com/products/tss-handbrake-sparco-mod/"
+          "image": "https://simufy.com/en/products/freno-de-mano-tss-thrustmaster"
         },
         {
           "id": "moza-hbp",
@@ -1247,7 +1247,7 @@
             "Xbox über Moza-Basis"
           ],
           "url": "https://eu.mozaracing.com/products/hbp-handbrake",
-          "image": "images/moza-hbp.webp"
+          "image": "https://eu.mozaracing.com/cdn/shop/files/MOZA-HBP-Handbrake-1.webp?v=1767606077"
         }
       ]
     },
@@ -1275,7 +1275,7 @@
             "Nur PC"
           ],
           "url": "https://simagic.com",
-          "image": "images/simagic-evo-pro-gt-neo-p1000.webp"
+          "image": "https://simagic.com/products/simagic-evo-sport-18nm-base-3-piece-bundle"
         },
         {
           "id": "logitech-rs50-rs-pedals",
@@ -1297,7 +1297,7 @@
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
           "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
-          "image": "https://www.galaxus.ch/en/s1/product/logitech-g-rs50-system-pc-xbox-one-s-xbox-one-x-xbox-series-s-xbox-series-x-game-controllers-61152257"
+          "image": "https://simufy.com/en/products/logitech-g-rs50-pack-8nm-base-y-volante"
         },
         {
           "id": "moza-r5s-pro",
@@ -1318,7 +1318,7 @@
             "PS5/PS4 und PC"
           ],
           "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
-          "image": "images/moza-r5s-pro.webp"
+          "image": "https://mozaracing.com/products/r5s-pro"
         },
         {
           "id": "fanatec-csl-dd-mclaren-starter-kit",
@@ -1338,7 +1338,7 @@
             "Xbox und PC"
           ],
           "url": "https://fanatec.com/eu-en/ready2race/csl-dd-mclaren-starter-kit-for-xbox-pc",
-          "image": "https://fanatec.com/ja-en/ready2race/csl-dd-ready2race-mclaren-bundle-for-xbox-pc"
+          "image": "https://fanatec.com/us-en/ready2race/csl-dd-qr2-ready2race-wrc-bundle-for-xbox-pc"
         },
         {
           "id": "turtle-beach-velocityone-race",
@@ -1359,7 +1359,7 @@
             "Xbox und PC"
           ],
           "url": "https://www.turtlebeach.com",
-          "image": "images/turtle-beach-velocityone-race.webp"
+          "image": "https://www.turtlebeach.com/products/velocity-one-race"
         },
         {
           "id": "thrustmaster-t598",
@@ -1380,7 +1380,7 @@
             "PS5 und PC"
           ],
           "url": "https://www.thrustmaster.com",
-          "image": "https://eshop.thrustmaster.com/en_us/t598-us-playstation-pc.html"
+          "image": "https://simufy.com/en/products/t598-playstation-pc"
         },
         {
           "id": "moza-r3-xbox",
@@ -1401,7 +1401,7 @@
             "Xbox und PC"
           ],
           "url": "https://mozaracing.com/products/r3-racing-bundle-xbox",
-          "image": "images/moza-r3-xbox.webp"
+          "image": "https://mozaracing.com/cdn/shop/files/R3_Xbox_PC-1_0803.png?v=1785732946"
         },
         {
           "id": "logitech-g923",
@@ -1423,7 +1423,7 @@
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
-          "image": "https://www.digitec.ch/en/s1/product/logitech-g-g923-trueforce-for-pc-and-playstation-pc-ps4-ps5-game-controllers-14032616"
+          "image": "https://simufy.com/en/products/logitech-g923-force-feedback-trueforce-pack-volante-pedales-para-ps-y-pc"
         }
       ]
     }

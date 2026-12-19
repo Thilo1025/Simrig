@@ -355,6 +355,20 @@ def download_image(source: str) -> bytes:
     return body
 
 
+def trim_border(image):
+    """Schneidet einen weissen oder transparenten Rand weg, damit das Produkt die Vorschau füllt."""
+    from PIL import Image, ImageChops
+
+    flat = Image.alpha_composite(Image.new("RGBA", image.size, "white"), image).convert("RGB")
+    diff = ImageChops.difference(flat, Image.new("RGB", image.size, "white")).convert("L")
+    box = diff.point(lambda v: 255 if v > 16 else 0).getbbox()
+    if not box:
+        return image
+    pad = round(max(box[2] - box[0], box[3] - box[1]) * 0.04)
+    return image.crop((max(box[0] - pad, 0), max(box[1] - pad, 0),
+                       min(box[2] + pad, image.width), min(box[3] + pad, image.height)))
+
+
 def save_image(product: dict, raw: bytes) -> str:
     from io import BytesIO
 
@@ -362,7 +376,7 @@ def save_image(product: dict, raw: bytes) -> str:
 
     with Image.open(BytesIO(raw)) as image:
         image.seek(0)
-        image = image.convert("RGBA")
+        image = trim_border(image.convert("RGBA"))
         image.thumbnail((IMAGE_SIZE, IMAGE_SIZE), Image.LANCZOS)
         IMAGE_DIR.mkdir(exist_ok=True)
         path = IMAGE_DIR / f"{product['id']}.webp"
