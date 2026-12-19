@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:03:28Z",
+  "updated": "2026-12-19",
   "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
@@ -27,6 +27,12 @@
             "Für DD-Basen bis 35 Nm",
             "GT- und Formel-Position"
           ],
+          "details": {
+            "Bauart": "Alu-Profil 40×160 mm",
+            "Für Basen bis": "35 Nm",
+            "Sitzposition": "GT und Formel",
+            "Masse": "1350 × 580 × 770 mm"
+          },
           "url": "https://sim-lab.eu",
           "image": "images/sim-lab-p1x-pro.webp"
         },
@@ -49,6 +55,9 @@
             "Für High-End-DD-Basen",
             "Sehr hohe Steifigkeit"
           ],
+          "details": {
+            "Bauart": "Alu-Profil (Premium)"
+          },
           "url": "https://trakracer.com",
           "image": "images/alpine-racing-trx-v2.webp"
         },
@@ -71,6 +80,9 @@
             "Für starke DD-Basen",
             "Viel Zubehör verfügbar"
           ],
+          "details": {
+            "Bauart": "Alu-Profil 160 mm"
+          },
           "url": "https://trakracer.com",
           "image": "images/trak-racer-tr160.webp"
         },
@@ -92,6 +104,9 @@
             "Fanatec-Montagepunkte",
             "GT-Sitzposition"
           ],
+          "details": {
+            "Sitzposition": "GT"
+          },
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-clubsport-gt-cockpit.webp"
         },
@@ -114,6 +129,10 @@
             "Für DD-Basen bis ca. 20 Nm",
             "Erweiterbar"
           ],
+          "details": {
+            "Bauart": "Alu-Profil",
+            "Für Basen bis": "ca. 20 Nm"
+          },
           "url": "https://sim-lab.eu",
           "image": "images/sim-lab-gt1-evo.webp"
         },
@@ -135,6 +154,9 @@
             "Alu-Profil 80 mm",
             "Kompakte Bauform"
           ],
+          "details": {
+            "Bauart": "Alu-Profil 80 mm"
+          },
           "url": "https://trakracer.com",
           "image": "images/trak-racer-tr80.webp"
         },
@@ -157,6 +179,9 @@
             "Mit Sitz",
             "Für Einsteiger-Lenkräder"
           ],
+          "details": {
+            "Bauart": "Stahlrohr, klappbar"
+          },
           "url": "https://nextlevelracing.com",
           "image": "images/nlr-f-gt-lite.webp"
         }
@@ -185,6 +210,12 @@
             "5 Jahre Garantie",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "35 Nm",
+            "Encoder": "23 Bit",
+            "Schnellkupplung": "Simucube Link QR",
+            "Gewicht": "13,0 kg"
+          },
           "url": "https://simucube.com/en-us/simucube-3-ultimate/",
           "image": "images/simucube-3-ultimate.webp"
         },
@@ -206,6 +237,12 @@
             "3 Jahre Garantie",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "25 Nm",
+            "Encoder": "23 Bit",
+            "Schnellkupplung": "Simucube Link QR",
+            "Gewicht": "11,0 kg"
+          },
           "url": "https://simucube.com/pages/simucube-3",
           "image": "images/simucube-3-pro.webp"
         },
@@ -227,6 +264,12 @@
             "3 Jahre Garantie",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "15 Nm",
+            "Encoder": "23 Bit",
+            "Schnellkupplung": "Simucube Link QR",
+            "Gewicht": "8,7 kg"
+          },
           "url": "https://simucube.com/pages/simucube-3",
           "image": "images/simucube-3-sport.webp"
         },
@@ -249,6 +292,10 @@
             "PS5/PS4 und PC",
             "Xbox nur mit Xbox-Lenkrad"
           ],
+          "details": {
+            "Drehmoment": "18 Nm (nach Update)",
+            "Schnellkupplung": "Fanatec QR2"
+          },
           "url": "https://www.fanatec.com/eu/en/p/wheel-bases/cs_dd+_eu/clubsport-dd-plus",
           "image": "images/fanatec-clubsport-dd-plus.webp"
         },
@@ -271,6 +318,11 @@
             "PS5/PS4 und PC",
             "Xbox mit Moza-ESX-Lenkrad"
           ],
+          "details": {
+            "Drehmoment": "18 Nm",
+            "Encoder": "21 Bit",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
           "image": "images/moza-r16s-ultra.webp"
         },
@@ -290,6 +342,11 @@
             "18 Nm",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "18 Nm",
+            "Encoder": "21 Bit",
+            "Gewicht": "ca. 8,6 kg"
+          },
           "url": "https://simagic.com/blogs/news/alpha-evo-series-out-now-html",
           "image": "images/simagic-alpha-evo-pro.webp"
         },
@@ -309,6 +366,11 @@
             "9 Nm",
             "Nur PC (laut Moza-Support)"
           ],
+          "details": {
+            "Drehmoment": "9 Nm",
+            "Encoder": "21 Bit",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-r9-v3.webp"
         },
@@ -331,6 +393,10 @@
             "Inkl. Lenkrad",
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
+          "details": {
+            "Drehmoment": "8 Nm",
+            "Gewicht": "4,4 kg"
+          },
           "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
           "image": "images/logitech-rs50-system.webp"
         },
@@ -351,6 +417,9 @@
             "8 Nm",
             "PS5/PS4 und PC"
           ],
+          "details": {
+            "Drehmoment": "8 Nm"
+          },
           "url": "https://www.fanatec.com/us/en/p/wheel-bases/gt_dd_pro_wb_us/gran-turismo-dd-pro-wheel-base-us",
           "image": "images/fanatec-gt-dd-pro.webp"
         },
@@ -371,6 +440,9 @@
             "350-V-Antrieb",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "26 Nm"
+          },
           "url": "https://sim-lab.eu/products/dds-torquesync",
           "image": "images/sim-lab-dds-torquesync-26.webp"
         }
@@ -398,6 +470,11 @@
             "Carbon",
             "Nur PC"
           ],
+          "details": {
+            "Durchmesser": "282 mm",
+            "Gewicht": "1100 g",
+            "Tasten": "12 beleuchtet"
+          },
           "url": "https://www.cubecontrols.com",
           "image": "images/cube-controls-f-pro.webp"
         },
@@ -417,6 +494,7 @@
             "High-End",
             "Nur PC"
           ],
+          "details": {},
           "url": "https://www.asetek.com/simsports/",
           "image": "images/asetek-invicta-formula.webp"
         },
@@ -437,6 +515,12 @@
             "Moza-Schnellwechsel",
             "Nur PC"
           ],
+          "details": {
+            "Durchmesser": "280 mm",
+            "Tasten": "10 beleuchtet",
+            "Display": "4,3\" Touchscreen",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-fsr2.webp"
         },
@@ -455,6 +539,7 @@
           "specs": [
             "Nur PC"
           ],
+          "details": {},
           "url": "https://www.asetek.com/simsports/",
           "image": "images/asetek-forte-formula-pro.webp"
         },
@@ -476,6 +561,10 @@
             "2,7\" OLED",
             "PS mit ClubSport DD+ / GT DD Pro"
           ],
+          "details": {
+            "Durchmesser": "290 mm",
+            "Display": "2,7\" OLED"
+          },
           "url": "https://www.fanatec.com/eu/en/p/steering-wheels/CRD-9020019-WW/clubsport-formula-v3",
           "image": "images/fanatec-clubsport-formula-v3.webp"
         },
@@ -497,6 +586,9 @@
             "4,3\" Display",
             "Für Thrustmaster-Basen"
           ],
+          "details": {
+            "Display": "4,3\""
+          },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-sf1000.webp"
         }
@@ -523,6 +615,7 @@
             "Simucube Wireless (SC)",
             "Nur PC"
           ],
+          "details": {},
           "url": "https://www.ascher-racing.com",
           "image": "images/ascher-artura-sport-sc.webp"
         },
@@ -542,6 +635,10 @@
             "Carbon",
             "Nur PC"
           ],
+          "details": {
+            "Durchmesser": "298 mm oder 320 mm (je nach Kranz)",
+            "Tasten": "6 beleuchtet"
+          },
           "url": "https://www.cubecontrols.com",
           "image": "images/cube-controls-gt-pro-v2.webp"
         },
@@ -562,6 +659,9 @@
             "Magnet-Paddles",
             "Nur PC"
           ],
+          "details": {
+            "Schaltwippen": "Magnetisch"
+          },
           "url": "https://simucube.com/en-us/products/tahko",
           "image": "images/simucube-tahko-gt-21.webp"
         },
@@ -582,6 +682,11 @@
             "Dual-Clutch",
             "Moza-Schnellwechsel"
           ],
+          "details": {
+            "Durchmesser": "300 mm",
+            "Tasten": "10 beleuchtet",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-gs-v2p.webp"
         },
@@ -601,6 +706,9 @@
             "LED-Anzeige",
             "Nur PC"
           ],
+          "details": {
+            "Display": "LED-Anzeige"
+          },
           "url": "https://simagic.com",
           "image": "images/simagic-gt-neo.webp"
         },
@@ -621,6 +729,10 @@
             "Butterfly-Form",
             "Nur PC"
           ],
+          "details": {
+            "Durchmesser": "300 mm",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-ks.webp"
         },
@@ -643,6 +755,9 @@
             "Analoge Paddles",
             "Xbox-lizenziert"
           ],
+          "details": {
+            "Schaltwippen": "Mit analogen Paddles"
+          },
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-csl-elite-mclaren-gt3-v2.webp"
         },
@@ -663,6 +778,9 @@
             "Xbox-lizenziert",
             "Für alle Moza-Basen"
           ],
+          "details": {
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/products/esx-steering-wheel",
           "image": "images/moza-esx.webp"
         },
@@ -684,6 +802,12 @@
             "Moza-Schnellwechsel",
             "Nur PC"
           ],
+          "details": {
+            "Durchmesser": "310 mm",
+            "Tasten": "8 beleuchtet + 2 hinten",
+            "Display": "2,85\" rund",
+            "Schnellkupplung": "Moza QR"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-vision-gs.webp"
         }
@@ -711,6 +835,10 @@
             "Preis pro Pedal",
             "Nur PC"
           ],
+          "details": {
+            "Pedale": "Einzelpedal",
+            "Bremse": "Aktives Force Feedback"
+          },
           "url": "https://simucube.com/en-gb/activepedal",
           "image": "images/simucube-activepedal-ultimate.webp"
         },
@@ -731,6 +859,11 @@
             "Hydraulik-Dämpfung",
             "Nur PC (USB)"
           ],
+          "details": {
+            "Pedale": "3",
+            "Bremse": "Load Cell, 200 kg (bis 140 kg Kraft)",
+            "Anschluss": "USB"
+          },
           "url": "https://heusinkveld.com",
           "image": "images/heusinkveld-ultimate-plus.webp"
         },
@@ -751,6 +884,11 @@
             "2 Pedale",
             "Nur PC (USB)"
           ],
+          "details": {
+            "Pedale": "2",
+            "Bremse": "Load Cell, 120 kg",
+            "Anschluss": "USB"
+          },
           "url": "https://heusinkveld.com",
           "image": "images/heusinkveld-sprint.webp"
         },
@@ -772,6 +910,10 @@
             "Gas und Bremse",
             "Xbox über Moza-Basis"
           ],
+          "details": {
+            "Pedale": "2 (Gas und Bremse)",
+            "Bremse": "Load Cell, 200 kg"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-crp2.webp"
         },
@@ -792,6 +934,9 @@
             "Modular",
             "Nur PC"
           ],
+          "details": {
+            "Bremse": "Load Cell"
+          },
           "url": "https://simagic.com/pages/details-p1000",
           "image": "images/simagic-p1000.webp"
         },
@@ -814,6 +959,10 @@
             "Vibrationsmotoren",
             "Konsole über Fanatec-Basis"
           ],
+          "details": {
+            "Pedale": "3",
+            "Bremse": "Load Cell"
+          },
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-clubsport-pedals-v3.webp"
         },
@@ -835,6 +984,10 @@
             "Load Cell 100 kg",
             "Tauschbare Federn"
           ],
+          "details": {
+            "Pedale": "3",
+            "Bremse": "Load Cell, 100 kg"
+          },
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-g-pro-pedals.webp"
         },
@@ -856,6 +1009,9 @@
             "Load Cell",
             "Konsole über Fanatec-Basis"
           ],
+          "details": {
+            "Bremse": "Load Cell"
+          },
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-csl-pedals-lc.webp"
         },
@@ -877,6 +1033,9 @@
             "Load Cell 75 kg",
             "PC, PS und Xbox"
           ],
+          "details": {
+            "Bremse": "Load Cell, 75 kg"
+          },
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-rs-pedals.webp"
         },
@@ -899,6 +1058,10 @@
             "2 Pedale (Gas und Bremse)",
             "Konsole über Fanatec-Basis"
           ],
+          "details": {
+            "Pedale": "2 (Gas und Bremse)",
+            "Bremse": "Load Cell"
+          },
           "url": "https://www.fanatec.com/eu/en/p/pedals/crd-9030005-ww/podium-pedals-sport",
           "image": "images/fanatec-podium-pedals-sport.webp"
         }
@@ -928,6 +1091,10 @@
             "Grösse L",
             "Halterungen separat"
           ],
+          "details": {
+            "Schale": "Glasfaser",
+            "Grösse": "L"
+          },
           "url": "https://sim-lab.eu/products/sparco-evo-l-qrt-sim-racing-seat",
           "image": "images/sparco-evo-l-qrt.webp"
         },
@@ -950,6 +1117,10 @@
             "Grösse XL",
             "Halterungen separat"
           ],
+          "details": {
+            "Schale": "Glasfaser",
+            "Grösse": "XL"
+          },
           "url": "https://sim-lab.eu/products/sparco-evo-xl-qrt-sim-racing-seat",
           "image": "images/sparco-evo-xl-qrt.webp"
         },
@@ -971,6 +1142,7 @@
             "Für lange Sessions",
             "Halterungen separat"
           ],
+          "details": {},
           "url": "https://sim-lab.eu",
           "image": "images/sim-lab-s1-enduro.webp"
         },
@@ -991,6 +1163,7 @@
           "specs": [
             "Passt zu Fanatec-Cockpits"
           ],
+          "details": {},
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-clubsport-seat.webp"
         },
@@ -1013,6 +1186,10 @@
             "Halterungen separat",
             "Für Sim Racing, nicht für Fahrzeuge"
           ],
+          "details": {
+            "Schale": "Glasfaser",
+            "FIA-Homologation": "Nein (Gaming-Version)"
+          },
           "url": "https://www.sparco-official.com"
         },
         {
@@ -1033,6 +1210,9 @@
             "Glasfaser-Schale",
             "Bei Sim-Lab mit Halterungen im Paket"
           ],
+          "details": {
+            "Schale": "Glasfaser"
+          },
           "url": "https://sim-lab.eu"
         }
       ]
@@ -1059,6 +1239,10 @@
             "Einstellbarer Dämpfer",
             "Nur PC (USB)"
           ],
+          "details": {
+            "Typ": "Sequenziell",
+            "Anschluss": "USB"
+          },
           "url": "https://simagic.com/pages/details-g1s",
           "image": "images/simagic-q1s.webp"
         },
@@ -1080,6 +1264,9 @@
             "H und sequenziell",
             "Konsole über Fanatec-Basis"
           ],
+          "details": {
+            "Typ": "H und sequenziell"
+          },
           "url": "https://www.fanatec.com",
           "image": "images/fanatec-clubsport-shifter-sq-v15.webp"
         },
@@ -1099,6 +1286,10 @@
             "Sequenziell",
             "Nur PC (USB)"
           ],
+          "details": {
+            "Typ": "Sequenziell",
+            "Anschluss": "USB"
+          },
           "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
           "image": "images/sim-lab-sq1.webp"
         },
@@ -1121,6 +1312,12 @@
             "Metall",
             "Hall-Sensoren"
           ],
+          "details": {
+            "Typ": "H und sequenziell",
+            "Gänge": "7+R",
+            "Sensor": "Hall",
+            "Material": "Metall"
+          },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-th8a.webp"
         },
@@ -1142,6 +1339,10 @@
             "Zwischengas-Funktion",
             "Xbox über Moza-Basis"
           ],
+          "details": {
+            "Typ": "H-Schaltung",
+            "Gänge": "7+R"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-hgp.webp"
         },
@@ -1162,6 +1363,9 @@
             "Sequenziell",
             "Xbox über Moza-Basis"
           ],
+          "details": {
+            "Typ": "Sequenziell"
+          },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-sgp.webp"
         },
@@ -1182,6 +1386,9 @@
           "specs": [
             "Nur H-Schaltung"
           ],
+          "details": {
+            "Typ": "H-Schaltung"
+          },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-th8s.webp"
         },
@@ -1203,6 +1410,10 @@
             "H-Schaltung 6+R",
             "Für Logitech-Lenkräder"
           ],
+          "details": {
+            "Typ": "H-Schaltung",
+            "Gänge": "6+R"
+          },
           "url": "https://logitechg.com/en-ch/products/driving/driving-force-shifter.html",
           "image": "images/logitech-driving-force-shifter.webp"
         }
@@ -1230,6 +1441,11 @@
             "Aluminium",
             "Nur PC (USB)"
           ],
+          "details": {
+            "Sensor": "Load Cell",
+            "Anschluss": "USB",
+            "Material": "Aluminium"
+          },
           "url": "https://heusinkveld.com",
           "image": "images/heusinkveld-handbrake-v2.webp"
         },
@@ -1250,6 +1466,10 @@
             "USB",
             "Nur PC"
           ],
+          "details": {
+            "Sensor": "Load Cell",
+            "Anschluss": "USB"
+          },
           "url": "https://sim-lab.eu/en-lu/collections/handbrake-and-shifter",
           "image": "images/sim-lab-xb1.webp"
         },
@@ -1271,6 +1491,9 @@
             "Load Cell",
             "Konsole über Fanatec-Basis"
           ],
+          "details": {
+            "Sensor": "Load Cell"
+          },
           "url": "https://www.fanatec.com/us/en/p/add-ons/crd-9050002-ww/clubsport-handbrake",
           "image": "images/fanatec-clubsport-handbrake-v2.webp"
         },
@@ -1292,6 +1515,9 @@
             "Handbremse + Shifter",
             "Alle Plattformen"
           ],
+          "details": {
+            "Modus": "Handbremse oder Shifter"
+          },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-tss-sparco.webp"
         },
@@ -1312,6 +1538,9 @@
             "Kontaktloser Sensor",
             "Xbox über Moza-Basis"
           ],
+          "details": {
+            "Sensor": "Kontaktlos (Hall)"
+          },
           "url": "https://eu.mozaracing.com/products/hbp-handbrake",
           "image": "images/moza-hbp.webp"
         },
@@ -1333,6 +1562,9 @@
             "Handbremse + Shifter",
             "Für Logitech RS50 und G PRO"
           ],
+          "details": {
+            "Modus": "Handbremse und Shifter"
+          },
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-rs-shifter-handbrake.webp"
         }
@@ -1361,6 +1593,12 @@
             "Load-Cell-Pedale",
             "Nur PC"
           ],
+          "details": {
+            "Wheelbase": "Simagic Alpha EVO Pro",
+            "Drehmoment": "18 Nm",
+            "Lenkrad": "Simagic GT Neo",
+            "Pedale": "Simagic P1000 (Load Cell)"
+          },
           "url": "https://simagic.com",
           "image": "images/simagic-evo-pro-gt-neo-p1000.webp"
         },
@@ -1383,6 +1621,11 @@
             "Load-Cell-Bremse",
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
+          "details": {
+            "Wheelbase": "Logitech RS50",
+            "Drehmoment": "8 Nm",
+            "Pedale": "Logitech RS Pedals (Load Cell, 75 kg)"
+          },
           "url": "https://www.logitechg.com/en-us/shop/p/rs50-system",
           "image": "images/logitech-rs50-rs-pedals.webp"
         },
@@ -1404,6 +1647,10 @@
             "Inkl. Pedale und Tischklemme",
             "PS5/PS4 und PC"
           ],
+          "details": {
+            "Drehmoment": "6 Nm",
+            "Extras": "Tischklemme"
+          },
           "url": "https://mozaracing.com/blogs/news/moza-playstation-officially-licensed-direct-drive-lineup",
           "image": "images/moza-r5s-pro.webp"
         },
@@ -1424,6 +1671,10 @@
             "5 Nm (8 Nm mit Boost Kit)",
             "Xbox und PC"
           ],
+          "details": {
+            "Wheelbase": "Fanatec CSL DD",
+            "Drehmoment": "5 Nm (8 Nm mit Boost Kit)"
+          },
           "url": "https://fanatec.com/eu-en/ready2race/csl-dd-mclaren-starter-kit-for-xbox-pc",
           "image": "images/fanatec-csl-dd-mclaren-starter-kit.webp"
         },
@@ -1445,6 +1696,10 @@
             "Load-Cell-Bremse",
             "Xbox und PC"
           ],
+          "details": {
+            "Drehmoment": "7,2 Nm",
+            "Pedale": "Mit Load-Cell-Bremse"
+          },
           "url": "https://www.turtlebeach.com",
           "image": "images/turtle-beach-velocityone-race.webp"
         },
@@ -1466,6 +1721,10 @@
             "Inkl. Pedale",
             "PS5 und PC"
           ],
+          "details": {
+            "Wheelbase": "Thrustmaster T598",
+            "Drehmoment": "5 Nm"
+          },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-t598.webp"
         },
@@ -1487,6 +1746,11 @@
             "Inkl. ESX-Lenkrad und Pedale",
             "Xbox und PC"
           ],
+          "details": {
+            "Wheelbase": "Moza R3",
+            "Drehmoment": "3,9 Nm",
+            "Lenkrad": "Moza ESX"
+          },
           "url": "https://mozaracing.com/products/r3-racing-bundle-xbox",
           "image": "images/moza-r3-xbox.webp"
         },
@@ -1509,6 +1773,10 @@
             "Inkl. Pedale",
             "PS- oder Xbox-Version (jeweils mit PC)"
           ],
+          "details": {
+            "Drehmoment": "Zahnradantrieb",
+            "Pedale": "3 Pedale"
+          },
           "url": "https://www.logitechg.com/en-us/shop/c/racing-wheels-pedals",
           "image": "images/logitech-g923.webp"
         },
@@ -1531,6 +1799,12 @@
             "PS5/PS4 und PC",
             "Seit 3.12.2026"
           ],
+          "details": {
+            "Wheelbase": "Thrustmaster T598-P",
+            "Drehmoment": "5 Nm",
+            "Lenkrad": "GT Wheel Add-On",
+            "Pedale": "Raceline 2-Pedals Load Cell"
+          },
           "url": "https://www.thrustmaster.com"
         },
         {
@@ -1550,6 +1824,10 @@
             "Load-Cell-Bremse 100 kg",
             "Nur PC"
           ],
+          "details": {
+            "Drehmoment": "9 Nm",
+            "Pedale": "Load-Cell-Bremse, 100 kg"
+          },
           "url": "https://www.nacongaming.com"
         }
       ]
