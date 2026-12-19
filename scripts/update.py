@@ -4,8 +4,11 @@
 1. KI-Recherche (nur wenn ANTHROPIC_API_KEY gesetzt ist): Claude recherchiert pro
    Kategorie im Web den aktuellen Markt und liefert eine neue Produktliste.
    Schlägt eine Kategorie fehl, bleibt ihre bisherige Liste unverändert.
-2. Produktbilder: Für Produkte ohne Feld "image" wird das Vorschaubild (og:image)
-   der Herstellerseite gesucht. Ein leerer String bedeutet "kein Bild".
+2. Produktbilder: Für Produkte ohne lokales Bild wird das Bild heruntergeladen,
+   verkleinert und unter images/ gespeichert. Quelle ist das Feld "image", falls es
+   eine Adresse enthält (Bild oder Webseite), sonst die Produktseite "url". Bei einer
+   Webseite wird deren Vorschaubild (og:image) genommen. Ein leerer String bedeutet
+   "kein Bild".
 
 Aufruf: python scripts/update.py
 """
@@ -24,7 +27,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 
-DATA_FILE = Path(__file__).resolve().parent.parent / "data.json"
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data.json"
+IMAGE_DIR = ROOT / "images"
+IMAGE_SIZE = 300  # Pixel, längere Seite; die App zeigt die Bilder 84 px gross
 
 # Modell und Aufwand lassen sich im Workflow per Umgebungsvariable ändern.
 MODEL = os.environ.get("SIMRANKING_MODEL") or "claude-opus-5-5"
@@ -296,7 +302,7 @@ def run_research(data: dict, today: str) -> bool:
 
 
 # --------------------------------------------------------------------------
-# Produktbilder (og:image der Herstellerseite)
+# Produktbilder (lokal gespeichert unter images/)
 # --------------------------------------------------------------------------
 
 class MetaImageParser(HTMLParser):
@@ -318,39 +324,85 @@ class MetaImageParser(HTMLParser):
         return next((self.found[k] for k in self.KEYS if k in self.found), None)
 
 
-def find_image(url: str) -> str:
-    try:
-        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-        with urllib.request.urlopen(request, timeout=15) as response:
-            html = response.read(800_000).decode(response.headers.get_content_charset() or "utf-8", "replace")
-            final_url = response.geturl()
-    except Exception as error:  # noqa: BLE001
-        print(f"    kein Bild für {url}: {error}")
-        return ""
+def http_get(url: str, limit: int) -> tuple[str, str, bytes]:
+    request = urllib.request.Request(url, headers={
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,image/webp,image/png,image/jpeg;q=0.9,*/*;q=0.5",
+    })
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return response.headers.get_content_type(), response.geturl(), response.read(limit)
+
+
+def download_image(source: str) -> bytes:
+    """Lädt ein Bild. Ist source eine Webseite, wird deren og:image geladen."""
+    content_type, final_url, body = http_get(source, 15_000_000)
+    if content_type.startswith("image/"):
+        return body
     parser = MetaImageParser()
     try:
-        parser.feed(html)
+        parser.feed(body.decode("utf-8", "replace"))
     except Exception:  # noqa: BLE001 - kaputtes HTML
         pass
-    image = parser.best()
-    if not image:
+    image_url = parser.best()
+    if not image_url:
+        raise ValueError("Seite hat kein Vorschaubild (og:image)")
+    image_url = urljoin(final_url, image_url.replace("&amp;", "&"))
+    if image_url.startswith("http://"):
+        image_url = "https://" + image_url[len("http://"):]
+    content_type, _, body = http_get(image_url, 15_000_000)
+    if not content_type.startswith("image/"):
+        raise ValueError(f"og:image ist kein Bild ({content_type})")
+    return body
+
+
+def save_image(product: dict, raw: bytes) -> str:
+    from io import BytesIO
+
+    from PIL import Image
+
+    with Image.open(BytesIO(raw)) as image:
+        image.seek(0)
+        image = image.convert("RGBA")
+        image.thumbnail((IMAGE_SIZE, IMAGE_SIZE), Image.LANCZOS)
+        IMAGE_DIR.mkdir(exist_ok=True)
+        path = IMAGE_DIR / f"{product['id']}.webp"
+        image.save(path, "WEBP", quality=82, method=6)
+    return path.relative_to(ROOT).as_posix()
+
+
+def local_image_exists(product: dict) -> bool:
+    image = product.get("image")
+    return isinstance(image, str) and image.startswith("images/") and (ROOT / image).is_file()
+
+
+def fetch_product_image(product: dict) -> str:
+    image = product.get("image")
+    source = image if isinstance(image, str) and image.startswith("https://") else product.get("url", "")
+    try:
+        return save_image(product, download_image(source))
+    except Exception as error:  # noqa: BLE001 - ein fehlendes Bild darf den Lauf nicht stoppen
+        print(f"    kein Bild für {product['brand']} {product['name']} ({source}): {error}")
         return ""
-    image = urljoin(final_url, image.replace("&amp;", "&"))
-    if image.startswith("http://"):
-        image = "https://" + image[len("http://"):]
-    return image if image.startswith("https://") else ""
 
 
 def resolve_images(data: dict) -> int:
-    todo = [p for c in data["categories"] for p in c["products"] if "image" not in p and p.get("url")]
-    if not todo:
-        return 0
-    print(f"Suche Bilder für {len(todo)} Produkte …")
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for product, image in zip(todo, pool.map(lambda p: find_image(p["url"]), todo)):
-            product["image"] = image
-    found = sum(1 for p in todo if p["image"])
-    print(f"    {found} Bilder gefunden")
+    products = [p for c in data["categories"] for p in c["products"]]
+    todo = [p for p in products if p.get("image") != "" and not local_image_exists(p)]
+    if todo:
+        print(f"Lade Bilder für {len(todo)} Produkte …")
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            paths = list(pool.map(fetch_product_image, todo))
+        for product, path in zip(todo, paths):
+            if path:  # sonst beim nächsten Lauf erneut versuchen
+                product["image"] = path
+        print(f"    {sum(1 for path in paths if path)} Bilder gespeichert")
+
+    # Bilder von Produkten, die nicht mehr in der Liste sind, löschen.
+    used = {p["image"] for p in products if p.get("image")}
+    if IMAGE_DIR.is_dir():
+        for path in IMAGE_DIR.glob("*.webp"):
+            if path.relative_to(ROOT).as_posix() not in used:
+                path.unlink()
     return len(todo)
 
 
