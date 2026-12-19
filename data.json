@@ -652,7 +652,7 @@
           ],
           "details": {},
           "url": "https://www.ascher-racing.com",
-          "image": "images/ascher-racing-f28-sc-v2.webp"
+          "image": "https://www.watercoolinguk.co.uk/product/ascher-racing-f28-sc-v2/"
         },
         {
           "id": "simagic-fx-pro",
@@ -963,8 +963,8 @@
             "Durchmesser": "300 mm",
             "Display": "2.99 Zoll HD"
           },
-          "url": "https://mozaracing.com/collections/shop",
-          "image": "https://www.galaxus.ch/en/s1/product/moza-ks-pro-pc-game-controllers-67218102"
+          "url": "https://mozaracing.com/products/ks-pro-wheel",
+          "image": "https://www.gtplanet.net/rigbuilder/products/ks-pro-steering-wheel/"
         },
         {
           "id": "moza-cs-pro",
@@ -2103,7 +2103,7 @@
             "Pedale": "ClubSport Pedals V3"
           },
           "url": "https://www.fanatec.com/eu/en/p/sim-racing-bundles/r2r_cs_dd+_qr2_gt3_eu/clubsport-dd-plus-ready2race-gt3-bundle-for-xbox-eu",
-          "image": "images/fanatec-clubsport-dd-ready2race-gt3-bundle-18-nm.webp"
+          "image": "https://www.gtplanet.net/rigbuilder/products/clubsport-dd-ready2race-gt3-bundle-18-nm/"
         },
         {
           "id": "fanatec-gran-turismo-dd-pro-5-nm",
@@ -2124,10 +2124,11 @@
           ],
           "details": {
             "Wheelbase": "Gran Turismo DD Pro",
-            "Drehmoment": "5 Nm"
+            "Drehmoment": "5 Nm",
+            "Pedale": "2 Pedale, Hall-Sensoren"
           },
-          "url": "https://www.fanatec.com/eu/en/c/sim-racing-bundles",
-          "image": "images/fanatec-gran-turismo-dd-pro-5-nm.webp"
+          "url": "https://fanatec.com/eu-en/bundles/gran-turismo-dd-pro-5-nm",
+          "image": "https://www.gtplanet.net/rigbuilder/products/gran-turismo-dd-pro-5-nm/"
         },
         {
           "id": "fanatec-csl-dd-ready2race-bundle-8-nm",
@@ -2201,7 +2202,7 @@
             "Extras": "Tischklemme"
           },
           "url": "https://www.cammusracing.com",
-          "image": "https://www.caseking.de/en/cammus-c5-bundle/GAJO-1283.html"
+          "image": "https://simracerzone.com/products/cammus-c5-bundle"
         },
         {
           "id": "thrustmaster-t300-rs-gt-edition",
@@ -2252,7 +2253,7 @@
             "Lenkrad": "28 cm, Leder"
           },
           "url": "https://www.thrustmaster.com/products/tx-racing-wheel-leather-edition/",
-          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-tx-racing-wheel-leather-edition-pc-xbox-one-s-xbox-one-x-xbox-series-s-xbox-series-x-ga-5659767"
+          "image": "https://www.ldlc.com/en/product/PB00206061.html"
         },
         {
           "id": "thrustmaster-t248r",
@@ -2278,7 +2279,7 @@
             "Pedale": "T3PM, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t248r/",
-          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t248r-pc-ps4-ps5-game-controllers-60344829"
+          "image": "https://www.gtplanet.net/rigbuilder/products/t248r/"
         },
         {
           "id": "thrustmaster-t248-xbox-pc",
@@ -2304,7 +2305,7 @@
             "Pedale": "T3PM, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t248/",
-          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t-248-xbox-series-xs-xbox-series-x-game-controllers-25332193"
+          "image": "https://www.gtplanet.net/rigbuilder/products/t248-wheel-xbox/"
         },
         {
           "id": "logitech-g-g29-g920-driving-force",
@@ -2331,7 +2332,7 @@
             "Pedale": "3 Pedale"
           },
           "url": "https://www.logitechg.com/de-ch/products/driving/driving-force-racing-wheel.html",
-          "image": "images/logitech-g-g29-g920-driving-force.webp"
+          "image": "https://www.gtplanet.net/rigbuilder/products/g29-fixed-wheel-playstation-pc/"
         },
         {
           "id": "thrustmaster-t128",
@@ -2357,7 +2358,7 @@
             "Pedale": "T2PM, 2 Pedale, magnetisch"
           },
           "url": "https://www.thrustmaster.com/products/t128/",
-          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t128-pc-game-controllers-22669934"
+          "image": "https://www.gtplanet.net/rigbuilder/products/t128/"
         }
       ]
     }
