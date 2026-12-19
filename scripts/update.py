@@ -77,7 +77,7 @@ SYSTEM_PROMPT = """Du recherchierst für die App "Sim Ranking", die Sim-Racer in
 Arbeitsweise:
 - Recherchiere mit web_search den aktuellen Stand: Neuheiten, Tests und Preise der letzten Monate. Neuere Quellen haben Vorrang. Prüfe wichtige Herstellerseiten mit web_fetch.
 - Nimm nur Produkte auf, die heute neu kaufbar sind. Keine eingestellten Produkte und keine nur angekündigten Produkte ohne Liefertermin.
-- Liefere 6 bis 10 Produkte, verteilt vom Einstieg bis zum High-End, damit der Budgetfilter sinnvoll funktioniert. Wo es Produkte für PlayStation und Xbox gibt, nimm auch solche auf.
+- Liefere 6 bis 10 Produkte, bei Lenkrad Formel, Lenkrad GT und Komplettsets 12 bis 22, verteilt vom Einstieg bis zum High-End, damit der Budgetfilter sinnvoll funktioniert. Beliebte Einsteigerprodukte gehören dazu (z. B. Thrustmaster T300 RS, T248, Logitech G29/G920). Entferne Produkte der aktuellen Liste nur, wenn sie nicht mehr neu kaufbar sind. Wo es Produkte für PlayStation und Xbox gibt, nimm auch solche auf.
 - Preise: in CHF inkl. MwSt. für die Schweiz. Nimm bevorzugt Preise von Schweizer Händlern (z. B. digitec.ch, galaxus.ch, brack.ch, alltron.ch, toppreise.ch) oder aus dem Schweizer Shop des Herstellers. Wenn es keinen CHF-Preis gibt, rechne den Euro-Preis realistisch um. Ganze Zahl.
 - platforms: nur Plattformen, auf denen das Produkt offiziell funktioniert ("pc", "ps", "xbox"). Wenn es auf Konsole nur über eine Basis derselben Marke oder nur mit einem bestimmten Lenkrad geht, nimm die Plattform auf und nenne die Bedingung in specs. Rigs und Sitze funktionieren überall.
 - performance (0-100): absolute Qualität in der Kategorie (Force Feedback, Präzision, Verarbeitung, Steifigkeit usw.). Das beste Produkt am Markt liegt nahe 100.

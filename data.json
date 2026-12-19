@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:28:32Z",
+  "updated": "2026-12-19T13:42:47Z",
   "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
@@ -591,6 +591,114 @@
           },
           "url": "https://www.thrustmaster.com",
           "image": "images/thrustmaster-sf1000.webp"
+        },
+        {
+          "id": "cube-controls-formula-csx-3",
+          "brand": "Cube Controls",
+          "name": "Formula CSX-3",
+          "price": 1449,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 95,
+          "value": 44,
+          "why_performance": "Das Topmodell von Cube Controls mit Carbon-Rahmen und sehr präzisen Schaltwippen, so nah am echten Formel-Lenkrad wie kaum ein anderes.",
+          "why_value": "Kostet fast so viel wie eine komplette Einsteiger-Ausrüstung, lohnt sich nur für sehr ambitionierte Fahrer.",
+          "specs": [
+            "Carbon-Rahmen",
+            "Display",
+            "Nur PC"
+          ],
+          "details": {},
+          "url": "https://www.cubecontrols.com",
+          "image": "https://thefrenchsimracer.com/en/products/cube-controls-formula-csx-3"
+        },
+        {
+          "id": "ascher-racing-f64-usb-v3",
+          "brand": "Ascher Racing",
+          "name": "F64-USB V3",
+          "price": 1079,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 91,
+          "value": 54,
+          "why_performance": "Sehr hochwertiges Formel-Lenkrad mit vielen Bedienelementen und hervorragenden Magnet-Schaltwippen.",
+          "why_value": "Teuer, aber langlebig und über USB mit jeder Basis nutzbar.",
+          "specs": [
+            "USB-Anschluss",
+            "Magnet-Schaltwippen",
+            "Nur PC"
+          ],
+          "details": {},
+          "url": "https://ascher-racing.com/int/f64-usb-v3",
+          "image": "https://simracer.at/en/products/ascher-racing-formula-wheel-f64-v3"
+        },
+        {
+          "id": "ascher-racing-f28-sc-v2",
+          "brand": "Ascher Racing",
+          "name": "F28-SC V2",
+          "price": 739,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 88,
+          "value": 66,
+          "why_performance": "Kompaktes Formel-Lenkrad mit hochwertigen Tastern und präzisen Schaltwippen, kabellos an Simucube-Basen.",
+          "why_value": "Gute Ascher-Qualität zu einem deutlich tieferen Preis als das F64.",
+          "specs": [
+            "Kabellos mit Simucube",
+            "Nur PC"
+          ],
+          "details": {},
+          "url": "https://www.ascher-racing.com",
+          "image": "https://thefrenchsimracer.com/en/products/ascher-racing-f28-sc-v2"
+        },
+        {
+          "id": "simagic-fx-pro",
+          "brand": "Simagic",
+          "name": "FX Pro",
+          "price": 599,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 85,
+          "value": 74,
+          "why_performance": "Formel-Lenkrad mit Carbon-Rahmen, Display und guten Magnet-Schaltwippen.",
+          "why_value": "Viel Formel-Feeling für den Preis, passt direkt an Simagic-Basen.",
+          "specs": [
+            "Carbon-Rahmen",
+            "290 mm breit",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "290 mm",
+            "Gewicht": "1.7 kg"
+          },
+          "url": "https://simagic.com/products/fx-pro",
+          "image": "https://simagic.com/products/fx-pro"
+        },
+        {
+          "id": "thrustmaster-tm-open-wheel-add-on",
+          "brand": "Thrustmaster",
+          "name": "TM Open Wheel Add-On",
+          "price": 137,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 52,
+          "value": 80,
+          "why_performance": "Einfaches Formel-Lenkrad zum Aufstecken auf Thrustmaster-Basen, solide für den Einstieg.",
+          "why_value": "Günstigster Weg zu einem Formel-Lenkrad für Thrustmaster-Basen wie T300 oder TX.",
+          "specs": [
+            "Für Thrustmaster-Basen",
+            "Plattform je nach Basis"
+          ],
+          "details": {},
+          "url": "https://www.thrustmaster.com/products/tm-open-wheel-add-on",
+          "image": "https://www.ldlc.com/fr-ch/fiche/PB00267503.html"
         }
       ]
     },
@@ -810,6 +918,145 @@
           },
           "url": "https://mozaracing.com/collections/shop",
           "image": "images/moza-vision-gs.webp"
+        },
+        {
+          "id": "moza-rs-v2",
+          "brand": "Moza",
+          "name": "RS V2",
+          "price": 359,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 80,
+          "value": 74,
+          "why_performance": "Klassisches rundes 33-cm-Lenkrad mit Lederkranz und vielen Tasten, sehr griffig.",
+          "why_value": "Guter Preis für ein vollwertiges rundes Lenkrad mit Leder.",
+          "specs": [
+            "330 mm, Leder",
+            "Für Moza-Basen",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "330 mm"
+          },
+          "url": "https://ca.mozaracing.com/products/rs-v2-wheel",
+          "image": "https://ca.mozaracing.com/products/rs-v2-wheel"
+        },
+        {
+          "id": "moza-ks-pro",
+          "brand": "Moza",
+          "name": "KS Pro",
+          "price": 339,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 79,
+          "value": 82,
+          "why_performance": "GT-Lenkrad aus Aluminium mit 2.99-Zoll-Display, 2026 neu vorgestellt.",
+          "why_value": "Display und hochwertige Bauweise zu einem mittleren Preis.",
+          "specs": [
+            "300 mm, Aluminium",
+            "2.99-Zoll-Display",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "300 mm",
+            "Display": "2.99 Zoll HD"
+          },
+          "url": "https://mozaracing.com/collections/shop",
+          "image": "https://www.galaxus.ch/en/s1/product/moza-ks-pro-pc-game-controllers-67218102"
+        },
+        {
+          "id": "moza-cs-pro",
+          "brand": "Moza",
+          "name": "CS Pro",
+          "price": 339,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 78,
+          "value": 80,
+          "why_performance": "Rundes Lenkrad mit carbonverstärktem Rahmen, Mikrofaser-Griff und 2.99-Zoll-Display.",
+          "why_value": "Gleich teuer wie das KS Pro, ideal für alle, die ein rundes Lenkrad wollen.",
+          "specs": [
+            "325 mm, rund",
+            "2.99-Zoll-Display",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "325 mm",
+            "Display": "2.99 Zoll HD"
+          },
+          "url": "https://us.mozaracing.com/pages/cs-pro-wheel",
+          "image": "https://www.gtplanet.net/rigbuilder/products/cs-pro-steering-wheel/"
+        },
+        {
+          "id": "moza-cs-v2p",
+          "brand": "Moza",
+          "name": "CS V2P",
+          "price": 233,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 71,
+          "value": 84,
+          "why_performance": "Rundes 33-cm-Lenkrad mit Mikrofaser-Griff und Aluminium-Front, solide verarbeitet.",
+          "why_value": "Günstiges rundes Lenkrad für Moza-Basen mit Kabelverbindung.",
+          "specs": [
+            "330 mm, rund",
+            "Nicht für R9/R16/R21 V1",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "330 mm"
+          },
+          "url": "https://ca.mozaracing.com/products/cs-v2p-wheel",
+          "image": "https://www.gtplanet.net/rigbuilder/products/cs-v2p-steering-wheel/"
+        },
+        {
+          "id": "simagic-neo-x-330r",
+          "brand": "Simagic",
+          "name": "NEO X-330R",
+          "price": 299,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 74,
+          "value": 82,
+          "why_performance": "Rundes 33-cm-Lenkrad mit guten Tasten und Schaltwippen, passt zu Simagic-Basen.",
+          "why_value": "Rundes Lenkrad mit guter Ausstattung zu einem fairen Preis.",
+          "specs": [
+            "330 mm, rund",
+            "Für Simagic-Basen",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "330 mm"
+          },
+          "url": "https://simagic.com",
+          "image": "https://www.caseking.de/en/simagic-neo-x-330r-simracing-steering-wheel/GAJO-1032.html"
+        },
+        {
+          "id": "thrustmaster-ferrari-488-gt3-wheel-add-on",
+          "brand": "Thrustmaster",
+          "name": "Ferrari 488 GT3 Wheel Add-On",
+          "price": 229,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 64,
+          "value": 74,
+          "why_performance": "Offizieller Nachbau des Ferrari-488-GT3-Lenkrads mit vielen Tasten, für Thrustmaster-Basen.",
+          "why_value": "Beliebtes GT-Upgrade für T300, T248 oder T818, Preis im Mittelfeld.",
+          "specs": [
+            "Für Thrustmaster-Basen",
+            "Plattform je nach Basis"
+          ],
+          "details": {},
+          "url": "https://www.thrustmaster.com/products/ferrari-488-gt3-wheel-add-on/",
+          "image": "https://www.ldlc.com/en/product/PB00591620.html"
         }
       ]
     },
@@ -1829,6 +2076,285 @@
             "Pedale": "Load-Cell-Bremse, 100 kg"
           },
           "url": "https://www.nacongaming.com"
+        },
+        {
+          "id": "fanatec-clubsport-dd-ready2race-gt3-bundle-18-nm",
+          "brand": "Fanatec",
+          "name": "ClubSport DD+ Ready2Race GT3 Bundle (18 Nm)",
+          "price": 1299,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 87,
+          "value": 72,
+          "why_performance": "Starke 18-Nm-Direct-Drive-Basis mit ClubSport Pedals V3 mit Load Cell, ein sehr komplettes Set.",
+          "why_value": "Teuer, aber Basis, Lenkrad und Load-Cell-Pedale sind deutlich günstiger als einzeln.",
+          "specs": [
+            "18 Nm Direct Drive",
+            "Load-Cell-Pedale",
+            "Xbox über das Lenkrad"
+          ],
+          "details": {
+            "Wheelbase": "ClubSport DD+",
+            "Drehmoment": "18 Nm",
+            "Lenkrad": "CSL Steering Wheel GT3, 300 mm",
+            "Pedale": "ClubSport Pedals V3"
+          },
+          "url": "https://www.fanatec.com/eu/en/p/sim-racing-bundles/r2r_cs_dd+_qr2_gt3_eu/clubsport-dd-plus-ready2race-gt3-bundle-for-xbox-eu"
+        },
+        {
+          "id": "fanatec-gran-turismo-dd-pro-5-nm",
+          "brand": "Fanatec",
+          "name": "Gran Turismo DD Pro (5 Nm)",
+          "price": 629,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 63,
+          "value": 80,
+          "why_performance": "Direct-Drive-Basis mit 5 Nm, GT-Lenkrad und Pedalen, offiziell für PlayStation lizenziert.",
+          "why_value": "Einer der günstigsten Direct-Drive-Einstiege für PlayStation.",
+          "specs": [
+            "5 Nm Direct Drive",
+            "PS5 lizenziert"
+          ],
+          "details": {
+            "Wheelbase": "Gran Turismo DD Pro",
+            "Drehmoment": "5 Nm"
+          },
+          "url": "https://www.fanatec.com/eu/en/c/sim-racing-bundles",
+          "image": "https://www.gran-turismo.com/us/products/peripherals/ddpro/"
+        },
+        {
+          "id": "fanatec-csl-dd-ready2race-bundle-8-nm",
+          "brand": "Fanatec",
+          "name": "CSL DD Ready2Race Bundle (8 Nm)",
+          "price": 499,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 67,
+          "value": 84,
+          "why_performance": "CSL DD mit 8 Nm, Lenkrad und Pedalen, deutlich stärker als Riemen-Lenkräder.",
+          "why_value": "Viel Direct-Drive-Kraft für unter 500 Franken.",
+          "specs": [
+            "8 Nm Direct Drive",
+            "Nur PC"
+          ],
+          "details": {
+            "Wheelbase": "CSL DD",
+            "Drehmoment": "8 Nm"
+          },
+          "url": "https://www.fanatec.com/eu/en/p/sim-racing-bundles/r2r_csl_dd_qr2_8nm_eu/csl-dd-qr2-ready2race-bundle-pc-8-nm-eu"
+        },
+        {
+          "id": "simagic-green-flag-bundle",
+          "brand": "Simagic",
+          "name": "Green Flag Bundle",
+          "price": 589,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 70,
+          "value": 90,
+          "why_performance": "EVO Sport mit 9 Nm, Lenkrad und P700-Pedalen, spürbar mehr Kraft als die meisten Einsteigersets.",
+          "why_value": "Sehr starkes Paket für den Preis, Simagic verkauft es dauerhaft zum Aktionspreis.",
+          "specs": [
+            "9 Nm Direct Drive",
+            "P700-Pedale",
+            "Nur PC"
+          ],
+          "details": {
+            "Wheelbase": "Alpha EVO Sport",
+            "Drehmoment": "9 Nm",
+            "Lenkrad": "NEO X-330R oder GT Neo",
+            "Pedale": "P700"
+          },
+          "url": "https://simagic.com/blogs/news/the-green-flag-599-bundle",
+          "image": "https://www.caseking.de/en/simagic-green-flag-bundle-sim-racing-set-evo-sport-9-nm-neo-x-330r-p700/GAJO-1624.html"
+        },
+        {
+          "id": "cammus-c5-bundle",
+          "brand": "Cammus",
+          "name": "C5 Bundle",
+          "price": 389,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 56,
+          "value": 80,
+          "why_performance": "Kleiner Direct-Drive-Antrieb mit 5 Nm, fest verbautem Lenkrad und Hall-Sensor-Pedalen.",
+          "why_value": "Direct Drive zum Preis eines Riemen-Lenkrads, aber nur für PC.",
+          "specs": [
+            "5 Nm Direct Drive",
+            "Hall-Sensoren",
+            "Nur PC"
+          ],
+          "details": {
+            "Drehmoment": "5 Nm",
+            "Pedale": "CP5, Hall-Sensoren",
+            "Extras": "Tischklemme"
+          },
+          "url": "https://www.cammusracing.com",
+          "image": "https://www.caseking.de/en/cammus-c5-bundle/GAJO-1283.html"
+        },
+        {
+          "id": "thrustmaster-t300-rs-gt-edition",
+          "brand": "Thrustmaster",
+          "name": "T300 RS GT Edition",
+          "price": 259,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 48,
+          "value": 76,
+          "why_performance": "Bewährtes Riemen-Lenkrad mit bürstenlosem Motor und drei Metall-Pedalen, Force Feedback kräftig, aber nicht ganz so fein wie Direct Drive.",
+          "why_value": "Klassiker für PlayStation mit grosser Auswahl an Zusatzlenkrädern.",
+          "specs": [
+            "Riemenantrieb",
+            "1080°",
+            "3 Pedale"
+          ],
+          "details": {
+            "Wheelbase": "Riemenantrieb, bürstenloser Motor",
+            "Lenkrad": "28 cm, abnehmbar",
+            "Pedale": "T3PA, 3 Pedale, Metall"
+          },
+          "url": "https://www.thrustmaster.com/products/t300rs-gt-edition/",
+          "image": "https://www.ldlc.com/en/product/PB00217205.html"
+        },
+        {
+          "id": "thrustmaster-tx-racing-wheel-leather-edition",
+          "brand": "Thrustmaster",
+          "name": "TX Racing Wheel Leather Edition",
+          "price": 319,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 47,
+          "value": 66,
+          "why_performance": "Riemen-Lenkrad mit Lederkranz, technisch ähnlich wie der T300 RS, aber für Xbox.",
+          "why_value": "Für Xbox solide, aber teurer als vergleichbare Sets.",
+          "specs": [
+            "Riemenantrieb",
+            "Lederkranz",
+            "Xbox und PC"
+          ],
+          "details": {
+            "Wheelbase": "Riemenantrieb, bürstenloser Motor",
+            "Lenkrad": "28 cm, Leder"
+          },
+          "url": "https://www.thrustmaster.com/products/tx-racing-wheel-leather-edition/",
+          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-tx-racing-wheel-leather-edition-pc-xbox-one-s-xbox-one-x-xbox-series-s-xbox-series-x-ga-5659767"
+        },
+        {
+          "id": "thrustmaster-t248r",
+          "brand": "Thrustmaster",
+          "name": "T248R",
+          "price": 289,
+          "platforms": [
+            "pc",
+            "ps"
+          ],
+          "performance": 46,
+          "value": 72,
+          "why_performance": "Überarbeiteter T248 von 2025 mit Hybrid-Antrieb, Display und Magnet-Pedalen.",
+          "why_value": "Gut ausgestattet, aber Direct-Drive-Sets kosten kaum mehr.",
+          "specs": [
+            "Hybrid-Antrieb",
+            "Display",
+            "Magnet-Pedale"
+          ],
+          "details": {
+            "Wheelbase": "Hybrid (Riemen und Zahnrad)",
+            "Drehmoment": "3.1 Nm",
+            "Pedale": "T3PM, magnetisch"
+          },
+          "url": "https://www.thrustmaster.com/products/t248r/",
+          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t248r-pc-ps4-ps5-game-controllers-60344829"
+        },
+        {
+          "id": "thrustmaster-t248-xbox-pc",
+          "brand": "Thrustmaster",
+          "name": "T248 (Xbox/PC)",
+          "price": 249,
+          "platforms": [
+            "pc",
+            "xbox"
+          ],
+          "performance": 45,
+          "value": 76,
+          "why_performance": "Hybrid-Antrieb mit Display und Magnet-Pedalen, für Xbox weiterhin im Angebot.",
+          "why_value": "Eines der besten Einsteiger-Lenkräder für Xbox.",
+          "specs": [
+            "Hybrid-Antrieb",
+            "Display",
+            "Xbox und PC"
+          ],
+          "details": {
+            "Wheelbase": "Hybrid (Riemen und Zahnrad)",
+            "Drehmoment": "3.1 Nm",
+            "Pedale": "T3PM, magnetisch"
+          },
+          "url": "https://www.thrustmaster.com/products/t248/",
+          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t-248-xbox-series-xs-xbox-series-x-game-controllers-25332193"
+        },
+        {
+          "id": "logitech-g-g29-g920-driving-force",
+          "brand": "Logitech G",
+          "name": "G29 / G920 Driving Force",
+          "price": 199,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 38,
+          "value": 76,
+          "why_performance": "Zahnrad-Antrieb mit zwei Motoren, Lederkranz und drei Pedalen, spürbar gröber als Riemen oder Direct Drive.",
+          "why_value": "Robust und oft im Angebot, ein bewährter Einstieg.",
+          "specs": [
+            "Zahnradantrieb",
+            "3 Pedale",
+            "G29 für PS, G920 für Xbox"
+          ],
+          "details": {
+            "Wheelbase": "Zahnradantrieb, 2 Motoren",
+            "Lenkrad": "28 cm, Leder",
+            "Pedale": "3 Pedale"
+          },
+          "url": "https://www.logitechg.com/de-ch/products/driving/driving-force-racing-wheel.html"
+        },
+        {
+          "id": "thrustmaster-t128",
+          "brand": "Thrustmaster",
+          "name": "T128",
+          "price": 142,
+          "platforms": [
+            "pc",
+            "ps",
+            "xbox"
+          ],
+          "performance": 34,
+          "value": 78,
+          "why_performance": "Einfaches Hybrid-Lenkrad mit zwei Magnet-Pedalen, für den allerersten Einstieg.",
+          "why_value": "Günstigstes Lenkrad mit Force Feedback in der Liste.",
+          "specs": [
+            "Hybrid-Antrieb",
+            "2 Pedale",
+            "PS- und Xbox-Version getrennt"
+          ],
+          "details": {
+            "Wheelbase": "Hybrid (Riemen und Zahnrad)",
+            "Pedale": "T2PM, 2 Pedale, magnetisch"
+          },
+          "url": "https://www.thrustmaster.com/products/t128/",
+          "image": "https://www.digitec.ch/en/s1/product/thrustmaster-t128-pc-game-controllers-22669934"
         }
       ]
     }
