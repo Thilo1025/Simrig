@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:42:47Z",
+  "updated": "2026-12-21",
   "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
@@ -699,6 +699,30 @@
           "details": {},
           "url": "https://www.thrustmaster.com/products/tm-open-wheel-add-on",
           "image": "images/thrustmaster-tm-open-wheel-add-on.webp"
+        },
+        {
+          "id": "simagic-fx-c",
+          "brand": "Simagic",
+          "name": "FX-C",
+          "price": 379,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 78,
+          "value": 82,
+          "why_performance": "Kompaktes Formel-Lenkrad für Simagic-Basen mit solider Ausstattung, aber ohne Display.",
+          "why_value": "Günstiger Einstieg in Formel-Lenkräder für Simagic-Basen, deutlich billiger als das FX Pro.",
+          "specs": [
+            "Ohne Display",
+            "Simagic-Schnellwechsel",
+            "Nur Simagic-Basen",
+            "Nur PC"
+          ],
+          "details": {
+            "Display": "Kein Display",
+            "Schnellkupplung": "Simagic QR"
+          },
+          "url": "https://simagic.com"
         }
       ]
     },
