@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-28T02:24:24Z",
   "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
@@ -1105,7 +1105,8 @@
             "Durchmesser": "320 mm",
             "Display": "5,5\" Touchscreen"
           },
-          "url": "https://simagic.com/products/ktm-x-bow-gt2-steering-wheel"
+          "url": "https://simagic.com/products/ktm-x-bow-gt2-steering-wheel",
+          "image": "images/simagic-ktm-x-bow-gt2.webp"
         }
       ]
     },
