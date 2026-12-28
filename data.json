@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:24:17Z",
+  "updated": "2026-12-28",
   "source": "KI-Recherche in einer geplanten Claude-Session, 9 von 9 Kategorien aktualisiert.",
   "currency": "CHF",
   "categories": [
@@ -1082,6 +1082,30 @@
           "details": {},
           "url": "https://www.thrustmaster.com/products/ferrari-488-gt3-wheel-add-on/",
           "image": "images/thrustmaster-ferrari-488-gt3-wheel-add-on.webp"
+        },
+        {
+          "id": "simagic-ktm-x-bow-gt2",
+          "brand": "Simagic",
+          "name": "KTM X-Bow GT2",
+          "price": 639,
+          "platforms": [
+            "pc"
+          ],
+          "performance": 88,
+          "value": 70,
+          "why_performance": "Offizielle Replika des KTM-X-Bow-GT2-Lenkrads mit 320 mm Durchmesser und grossem 5,5-Zoll-Touchscreen.",
+          "why_value": "Für ein lizenziertes Replika-Lenkrad mit Touchscreen fair bepreist, aber nur für Simagic-Basen.",
+          "specs": [
+            "320 mm",
+            "5,5\" Touchscreen",
+            "Nur Simagic-Basen",
+            "Nur PC"
+          ],
+          "details": {
+            "Durchmesser": "320 mm",
+            "Display": "5,5\" Touchscreen"
+          },
+          "url": "https://simagic.com/products/ktm-x-bow-gt2-steering-wheel"
         }
       ]
     },
